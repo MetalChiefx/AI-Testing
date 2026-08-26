@@ -9,7 +9,7 @@ import json
 # Model Folder Configuration
 # --------------------------------------------------
 
-MODEL_DIR = "./tiny_transformer_model/model"
+MODEL_DIR = "tiny_transformer_model/model"
 
 MODEL_FILE = f"{MODEL_DIR}/pytorch_model.bin"
 VOCAB_FILE = f"{MODEL_DIR}/vocab.json"
