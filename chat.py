@@ -3,16 +3,15 @@ import torch.nn as nn
 from torch.nn import functional as F
 from pathlib import Path
 import json
-
+from transformers import PreTrainedTokenizerFast
 
 # --------------------------------------------------
 # Model Folder Configuration
 # --------------------------------------------------
 
 MODEL_DIR = "tiny_transformer_model/model"
-
+TOKENIZER_DIR = "tiny_transformer_model/tokenizer"
 MODEL_FILE = f"{MODEL_DIR}/pytorch_model.bin"
-VOCAB_FILE = f"{MODEL_DIR}/vocab.json"
 CONFIG_FILE = f"{MODEL_DIR}/config.json"
 
 
@@ -46,9 +45,7 @@ def load_json(file_path):
 
 
 config = load_json(CONFIG_FILE)
-char_to_id = load_json(VOCAB_FILE)
 
-id_to_char = {int(v): k for k, v in char_to_id.items()}
 
 vocab_size = int(config["vocab_size"])
 BLOCK_SIZE = int(config["block_size"])
@@ -71,34 +68,54 @@ print(f"Layers: {NUM_LAYERS}")
 # --------------------------------------------------
 # Character-Level Tokenizer
 # --------------------------------------------------
+def load_tokenizer():
+    tokenizer_path = Path(TOKENIZER_DIR)
 
+    if not tokenizer_path.exists():
+        raise FileNotFoundError(
+            f"Tokenizer directory does not exist: {TOKENIZER_DIR}"
+        )
+
+    tokenizer = PreTrainedTokenizerFast.from_pretrained(
+        TOKENIZER_DIR
+    )
+
+    if tokenizer.pad_token is None:
+        tokenizer.pad_token = "[PAD]"
+
+    if tokenizer.unk_token is None:
+        tokenizer.unk_token = "[UNK]"
+
+    if tokenizer.bos_token is None:
+        tokenizer.bos_token = "[BOS]"
+
+    if tokenizer.eos_token is None:
+        tokenizer.eos_token = "[EOS]"
+
+    return tokenizer
+
+
+tokenizer = load_tokenizer()
+vocab_size = len(tokenizer)
+
+print(f"Loaded tokenizer vocabulary size: {vocab_size}")
+
+#--------------------
+# Encode/decode
+#--------------------
 def encode(input_text):
-    """
-    Converts text into character IDs.
-
-    Since this is a character-level model, every character in the prompt
-    must exist in the training vocabulary. Unknown characters are skipped.
-    """
-
-    encoded = []
-
-    for ch in input_text:
-        if ch in char_to_id:
-            encoded.append(char_to_id[ch])
-        else:
-            print(f"Warning: character not in vocabulary and will be skipped: {repr(ch)}")
-
-    return encoded
+    return tokenizer.encode(
+        input_text,
+        add_special_tokens=False
+    )
 
 
 def decode(token_ids):
-    """
-    Converts token IDs back into text.
-    """
-
-    return "".join([id_to_char[int(i)] for i in token_ids if int(i) in id_to_char])
-
-
+    return tokenizer.decode(
+        token_ids,
+        skip_special_tokens=True,
+        clean_up_tokenization_spaces=True
+    )
 # --------------------------------------------------
 # Transformer Components
 # --------------------------------------------------
@@ -259,9 +276,9 @@ class TinyTransformerLanguageModel(nn.Module):
     def generate(
         self,
         index,
-        max_new_tokens=1000,
+        max_new_tokens=300,
         temperature=0.8,
-        top_k=20
+        top_k=30
     ):
         """
         Generates new text.
@@ -330,20 +347,22 @@ def load_model():
 def generate_response(
     model,
     prompt,
-    max_new_tokens=1000,
+    max_new_tokens=300,
     temperature=0.8,
-    top_k=20
+    top_k=30
 ):
-    token_ids = encode(prompt)
-
-    if len(token_ids) == 0:
-        return "I could not encode the prompt because none of the characters exist in the model vocabulary."
-
-    input_tensor = torch.tensor(
-        [token_ids],
-        dtype=torch.long,
-        device=device
+    encoded_prompt = tokenizer(
+        prompt,
+        return_tensors="pt",
+        add_special_tokens=False
     )
+
+    input_tensor = encoded_prompt["input_ids"].to(device)
+
+    if input_tensor.shape[1] == 0:
+        return "The tokenizer could not encode the prompt."
+
+    prompt_length = input_tensor.shape[1]
 
     generated_ids = model.generate(
         input_tensor,
@@ -352,9 +371,17 @@ def generate_response(
         top_k=top_k
     )
 
-    generated_text = decode(generated_ids[0].tolist())
+    # Decode only newly generated tokens.
+    new_token_ids = generated_ids[0, prompt_length:].tolist()
 
-    return generated_text
+    generated_text = tokenizer.decode(
+        new_token_ids,
+        skip_special_tokens=True,
+        clean_up_tokenization_spaces=True
+    )
+
+    return generated_text.strip()
+
 
 
 def chat_loop():

@@ -1,0 +1,8611 @@
+{
+  "version": "1.0",
+  "truncation": null,
+  "padding": null,
+  "added_tokens": [
+    {
+      "id": 0,
+      "content": "[PAD]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 1,
+      "content": "[UNK]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 2,
+      "content": "[BOS]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    },
+    {
+      "id": 3,
+      "content": "[EOS]",
+      "single_word": false,
+      "lstrip": false,
+      "rstrip": false,
+      "normalized": false,
+      "special": true
+    }
+  ],
+  "normalizer": null,
+  "pre_tokenizer": {
+    "type": "Whitespace"
+  },
+  "post_processor": {
+    "type": "TemplateProcessing",
+    "single": [
+      {
+        "Sequence": {
+          "id": "A",
+          "type_id": 0
+        }
+      }
+    ],
+    "pair": [
+      {
+        "Sequence": {
+          "id": "A",
+          "type_id": 0
+        }
+      },
+      {
+        "Sequence": {
+          "id": "B",
+          "type_id": 1
+        }
+      }
+    ],
+    "special_tokens": {}
+  },
+  "decoder": null,
+  "model": {
+    "type": "BPE",
+    "dropout": null,
+    "unk_token": "[UNK]",
+    "continuing_subword_prefix": null,
+    "end_of_word_suffix": null,
+    "fuse_unk": false,
+    "byte_fallback": false,
+    "ignore_merges": false,
+    "vocab": {
+      "[PAD]": 0,
+      "[UNK]": 1,
+      "[BOS]": 2,
+      "[EOS]": 3,
+      "#": 4,
+      "'": 5,
+      ",": 6,
+      "-": 7,
+      ".": 8,
+      "0": 9,
+      "1": 10,
+      "2": 11,
+      "3": 12,
+      "4": 13,
+      "5": 14,
+      "6": 15,
+      "8": 16,
+      "9": 17,
+      ":": 18,
+      "=": 19,
+      "A": 20,
+      "B": 21,
+      "C": 22,
+      "D": 23,
+      "E": 24,
+      "F": 25,
+      "G": 26,
+      "H": 27,
+      "I": 28,
+      "J": 29,
+      "L": 30,
+      "M": 31,
+      "N": 32,
+      "O": 33,
+      "P": 34,
+      "R": 35,
+      "S": 36,
+      "T": 37,
+      "U": 38,
+      "V": 39,
+      "W": 40,
+      "X": 41,
+      "_": 42,
+      "a": 43,
+      "b": 44,
+      "c": 45,
+      "d": 46,
+      "e": 47,
+      "f": 48,
+      "g": 49,
+      "h": 50,
+      "i": 51,
+      "k": 52,
+      "l": 53,
+      "m": 54,
+      "n": 55,
+      "o": 56,
+      "p": 57,
+      "q": 58,
+      "r": 59,
+      "s": 60,
+      "t": 61,
+      "u": 62,
+      "v": 63,
+      "w": 64,
+      "x": 65,
+      "y": 66,
+      "z": 67,
+      "es": 68,
+      "or": 69,
+      "on": 70,
+      "ti": 71,
+      "er": 72,
+      "in": 73,
+      "an": 74,
+      "en": 75,
+      "re": 76,
+      "tion": 77,
+      "st": 78,
+      "al": 79,
+      "ro": 80,
+      "ic": 81,
+      "ation": 82,
+      "at": 83,
+      "et": 84,
+      "it": 85,
+      "and": 86,
+      "ac": 87,
+      "etw": 88,
+      "ec": 89,
+      "ork": 90,
+      "ent": 91,
+      "ag": 92,
+      "vi": 93,
+      "pro": 94,
+      "etwork": 95,
+      "de": 96,
+      "pl": 97,
+      "age": 98,
+      "ing": 99,
+      "th": 100,
+      "res": 101,
+      "for": 102,
+      "ed": 103,
+      "il": 104,
+      "co": 105,
+      "ra": 106,
+      "orage": 107,
+      "ity": 108,
+      "ab": 109,
+      "con": 110,
+      "network": 111,
+      "tu": 112,
+      "to": 113,
+      "ce": 114,
+      "per": 115,
+      "lo": 116,
+      "ser": 117,
+      "ication": 118,
+      "is": 119,
+      "form": 120,
+      "##": 121,
+      "==": 122,
+      "are": 123,
+      "ar": 124,
+      "ur": 125,
+      "su": 126,
+      "ver": 127,
+      "ap": 128,
+      "ment": 129,
+      "un": 130,
+      "ess": 131,
+      "storage": 132,
+      "tual": 133,
+      "dat": 134,
+      "rtual": 135,
+      "ad": 136,
+      "provi": 137,
+      "le": 138,
+      "us": 139,
+      "com": 140,
+      "ig": 141,
+      "im": 142,
+      "ect": 143,
+      "me": 144,
+      "tra": 145,
+      "ut": 146,
+      "plication": 147,
+      "ch": 148,
+      "red": 149,
+      "data": 150,
+      "hin": 151,
+      "ly": 152,
+      "abil": 153,
+      "iz": 154,
+      "str": 155,
+      "ance": 156,
+      "provide": 157,
+      "comm": 158,
+      "em": 159,
+      "ff": 160,
+      "wit": 161,
+      "achin": 162,
+      "as": 163,
+      "ul": 164,
+      "vic": 165,
+      "xt": 166,
+      "yst": 167,
+      "int": 168,
+      "virtual": 169,
+      "ystem": 170,
+      "he": 171,
+      "machin": 172,
+      "system": 173,
+      "ort": 174,
+      "conn": 175,
+      "ve": 176,
+      "ware": 177,
+      "formance": 178,
+      "ability": 179,
+      "ire": 180,
+      "tin": 181,
+      "performance": 182,
+      "###": 183,
+      "application": 184,
+      "St": 185,
+      "Network": 186,
+      "ail": 187,
+      "cess": 188,
+      "ho": 189,
+      "ies": 190,
+      "mo": 191,
+      "of": 192,
+      "port": 193,
+      "up": 194,
+      "server": 195,
+      "cal": 196,
+      "des": 197,
+      "man": 198,
+      "oper": 199,
+      "our": 200,
+      "enc": 201,
+      "systems": 202,
+      "Storage": 203,
+      "ces": 204,
+      "ls": 205,
+      "ern": 206,
+      "ization": 207,
+      "ffic": 208,
+      "servers": 209,
+      "qu": 210,
+      "EN": 211,
+      "min": 212,
+      "ers": 213,
+      "sup": 214,
+      "und": 215,
+      "witch": 216,
+      "vices": 217,
+      "Mware": 218,
+      "VMware": 219,
+      "av": 220,
+      "id": 221,
+      "iti": 222,
+      "istr": 223,
+      "ys": 224,
+      "ining": 225,
+      "the": 226,
+      "ress": 227,
+      "resour": 228,
+      "networks": 229,
+      "traffic": 230,
+      "commun": 231,
+      "machines": 232,
+      "ting": 233,
+      "operation": 234,
+      "support": 235,
+      "po": 236,
+      "rou": 237,
+      "ical": 238,
+      "ack": 239,
+      "access": 240,
+      "applications": 241,
+      "ain": 242,
+      "dress": 243,
+      "ext": 244,
+      "ib": 245,
+      "li": 246,
+      "put": 247,
+      "enti": 248,
+      "ate": 249,
+      "ecur": 250,
+      "enter": 251,
+      "prot": 252,
+      "impro": 253,
+      "ects": 254,
+      "ailability": 255,
+      "communication": 256,
+      "ecurity": 257,
+      "Vi": 258,
+      "asu": 259,
+      "lu": 260,
+      "mon": 261,
+      "ph": 262,
+      "ss": 263,
+      "uc": 264,
+      "itor": 265,
+      "able": 266,
+      "cont": 267,
+      "address": 268,
+      "measu": 269,
+      "training": 270,
+      "ulti": 271,
+      "witches": 272,
+      "Virtual": 273,
+      "au": 274,
+      "betw": 275,
+      "cap": 276,
+      "een": 277,
+      "fra": 278,
+      "ves": 279,
+      "yp": 280,
+      "ans": 281,
+      "requ": 282,
+      "ple": 283,
+      "ture": 284,
+      "very": 285,
+      "ments": 286,
+      "struc": 287,
+      "host": 288,
+      "between": 289,
+      "CP": 290,
+      "CU": 291,
+      "DO": 292,
+      "FI": 293,
+      "LE": 294,
+      "MEN": 295,
+      "ay": 296,
+      "can": 297,
+      "clu": 298,
+      "gh": 299,
+      "lp": 300,
+      "ma": 301,
+      "txt": 302,
+      "user": 303,
+      "ecti": 304,
+      "log": 305,
+      "===": 306,
+      "=====": 307,
+      "ard": 308,
+      "igh": 309,
+      "common": 310,
+      "help": 311,
+      "manage": 312,
+      "ency": 313,
+      "rough": 314,
+      "CUMEN": 315,
+      "DOCUMEN": 316,
+      "FILE": 317,
+      "DOCUMENT": 318,
+      "ron": 319,
+      "ryp": 320,
+      "rans": 321,
+      "sp": 322,
+      "ts": 323,
+      "ors": 324,
+      "anc": 325,
+      "envi": 326,
+      "reco": 327,
+      "load": 328,
+      "provides": 329,
+      "availability": 330,
+      "resources": 331,
+      "monitor": 332,
+      "frastruc": 333,
+      "commonly": 334,
+      "environ": 335,
+      "frastructure": 336,
+      "Dat": 337,
+      "IP": 338,
+      "el": 339,
+      "if": 340,
+      "lay": 341,
+      "multi": 342,
+      "se": 343,
+      "switches": 344,
+      "ter": 345,
+      "ud": 346,
+      "work": 347,
+      "time": 348,
+      "inform": 349,
+      "ant": 350,
+      "ence": 351,
+      "ross": 352,
+      "ates": 353,
+      "atform": 354,
+      "across": 355,
+      "ech": 356,
+      "devices": 357,
+      "platform": 358,
+      "through": 359,
+      "loud": 360,
+      "ministr": 361,
+      "operational": 362,
+      "point": 363,
+      "auth": 364,
+      "recovery": 365,
+      "workload": 366,
+      "information": 367,
+      "AN": 368,
+      "The": 369,
+      "fro": 370,
+      "ks": 371,
+      "no": 372,
+      "ning": 373,
+      "sh": 374,
+      "security": 375,
+      "tor": 376,
+      "trans": 377,
+      "vity": 378,
+      "wal": 379,
+      "tions": 380,
+      "ages": 381,
+      "ign": 382,
+      "redu": 383,
+      "vice": 384,
+      "machine": 385,
+      "connecti": 386,
+      "irewal": 387,
+      "mode": 388,
+      "encryp": 389,
+      "ackup": 390,
+      "improves": 391,
+      "multiple": 392,
+      "platforms": 393,
+      "from": 394,
+      "connectivity": 395,
+      "DN": 396,
+      "Eth": 397,
+      "In": 398,
+      "am": 399,
+      "bal": 400,
+      "bus": 401,
+      "fig": 402,
+      "ist": 403,
+      "vS": 404,
+      "iness": 405,
+      "ens": 406,
+      "reli": 407,
+      "ster": 408,
+      "atency": 409,
+      "acity": 410,
+      "ents": 411,
+      "ile": 412,
+      "config": 413,
+      "services": 414,
+      "lear": 415,
+      "impl": 416,
+      "ized": 417,
+      "connect": 418,
+      "ernet": 419,
+      "ysical": 420,
+      "physical": 421,
+      "addresses": 422,
+      "measures": 423,
+      "hosts": 424,
+      "maint": 425,
+      "management": 426,
+      "environments": 427,
+      "Data": 428,
+      "workloads": 429,
+      "DNS": 430,
+      "Ethernet": 431,
+      "business": 432,
+      "Cloud": 433,
+      "Gb": 434,
+      "High": 435,
+      "Mo": 436,
+      "SI": 437,
+      "cre": 438,
+      "cation": 439,
+      "do": 440,
+      "ge": 441,
+      "gro": 442,
+      "ion": 443,
+      "less": 444,
+      "om": 445,
+      "pr": 446,
+      "pres": 447,
+      "sens": 448,
+      "simpl": 449,
+      "tes": 450,
+      "tech": 451,
+      "ure": 452,
+      "ures": 453,
+      "ine": 454,
+      "ators": 455,
+      "that": 456,
+      "rays": 457,
+      "abas": 458,
+      "low": 459,
+      "arrays": 460,
+      "uration": 461,
+      "use": 462,
+      "using": 463,
+      "used": 464,
+      "redund": 465,
+      "abiliti": 466,
+      "Networking": 467,
+      "itive": 468,
+      "istrib": 469,
+      "protects": 470,
+      "communications": 471,
+      "contro": 472,
+      "capacity": 473,
+      "require": 474,
+      "monitoring": 475,
+      "layer": 476,
+      "ministrators": 477,
+      "nolog": 478,
+      "configuration": 479,
+      "sensitive": 480,
+      "simplif": 481,
+      "technolog": 482,
+      "abilities": 483,
+      "istribut": 484,
+      "AR": 485,
+      "Ad": 486,
+      "Com": 487,
+      "ES": 488,
+      "Lo": 489,
+      "ST": 490,
+      "Security": 491,
+      "Xi": 492,
+      "af": 493,
+      "ating": 494,
+      "center": 495,
+      "di": 496,
+      "dis": 497,
+      "dern": 498,
+      "ex": 499,
+      "ll": 500,
+      "les": 501,
+      "led": 502,
+      "latency": 503,
+      "ol": 504,
+      "rup": 505,
+      "sho": 506,
+      "scal": 507,
+      "text": 508,
+      "uti": 509,
+      "est": 510,
+      "tive": 511,
+      "sters": 512,
+      "allow": 513,
+      "rout": 514,
+      "ated": 515,
+      "cop": 516,
+      "area": 517,
+      "inter": 518,
+      "connects": 519,
+      "ireless": 520,
+      "tinu": 521,
+      "END": 522,
+      "resource": 523,
+      "operations": 524,
+      "acket": 525,
+      "pute": 526,
+      "protect": 527,
+      "improve": 528,
+      "measured": 529,
+      "users": 530,
+      "helps": 531,
+      "authenti": 532,
+      "share": 533,
+      "irewalls": 534,
+      "encryption": 535,
+      "Infrastructure": 536,
+      "maintain": 537,
+      "ART": 538,
+      "ESXi": 539,
+      "START": 540,
+      "util": 541,
+      "Ap": 542,
+      "DH": 543,
+      "Fib": 544,
+      "Firewalls": 545,
+      "Re": 546,
+      "TCP": 547,
+      "aster": 548,
+      "be": 549,
+      "backup": 550,
+      "fer": 551,
+      "fac": 552,
+      "gul": 553,
+      "hy": 554,
+      "hard": 555,
+      "high": 556,
+      "ms": 557,
+      "nap": 558,
+      "op": 559,
+      "ous": 560,
+      "out": 561,
+      "pon": 562,
+      "pat": 563,
+      "pred": 564,
+      "sec": 565,
+      "sign": 566,
+      "te": 567,
+      "wid": 568,
+      "ord": 569,
+      "tim": 570,
+      "into": 571,
+      "infrastructure": 572,
+      "anning": 573,
+      "repres": 574,
+      "stor": 575,
+      "stand": 576,
+      "ics": 577,
+      "andwid": 578,
+      "acti": 579,
+      "proto": 580,
+      "def": 581,
+      "planning": 582,
+      "restor": 583,
+      "ables": 584,
+      "consu": 585,
+      "networking": 586,
+      "service": 587,
+      "ise": 588,
+      "databas": 589,
+      "minim": 590,
+      "identi": 591,
+      "supports": 592,
+      "contain": 593,
+      "capabilities": 594,
+      "clusters": 595,
+      "reduce": 596,
+      "model": 597,
+      "balanc": 598,
+      "reliable": 599,
+      "prise": 600,
+      "technologies": 601,
+      "Administrators": 602,
+      "shots": 603,
+      "copies": 604,
+      "utilization": 605,
+      "DHCP": 606,
+      "gular": 607,
+      "hyper": 608,
+      "hardware": 609,
+      "napshots": 610,
+      "predic": 611,
+      "andwidth": 612,
+      "protoco": 613,
+      "databases": 614,
+      "identif": 615,
+      "0Gb": 616,
+      "An": 617,
+      "Av": 618,
+      "Backup": 619,
+      "Ch": 620,
+      "Con": 621,
+      "CSI": 622,
+      "DP": 623,
+      "Distribut": 624,
+      "LAN": 625,
+      "Multi": 626,
+      "Snapshots": 627,
+      "SCSI": 628,
+      "Th": 629,
+      "UDP": 630,
+      "VLAN": 631,
+      "_training": 632,
+      "_text": 633,
+      "bo": 634,
+      "bas": 635,
+      "bandwidth": 636,
+      "cr": 637,
+      "cu": 638,
+      "cent": 639,
+      "ced": 640,
+      "eb": 641,
+      "ev": 642,
+      "eed": 643,
+      "fail": 644,
+      "frequ": 645,
+      "gan": 646,
+      "gen": 647,
+      "iSCSI": 648,
+      "ken": 649,
+      "kpoint": 650,
+      "mor": 651,
+      "mis": 652,
+      "mig": 653,
+      "nel": 654,
+      "ntime": 655,
+      "nam": 656,
+      "oy": 657,
+      "over": 658,
+      "packet": 659,
+      "ral": 660,
+      "sor": 661,
+      "sist": 662,
+      "ual": 663,
+      "val": 664,
+      "web": 665,
+      "wntime": 666,
+      "tical": 667,
+      "inclu": 668,
+      "insp": 669,
+      "annel": 670,
+      "enables": 671,
+      "replication": 672,
+      "als": 673,
+      "alth": 674,
+      "ection": 675,
+      "eckpoint": 676,
+      "visor": 677,
+      "proced": 678,
+      "depl": 679,
+      "deli": 680,
+      "device": 681,
+      "raph": 682,
+      "continu": 683,
+      "loss": 684,
+      "sers": 685,
+      "isol": 686,
+      "ary": 687,
+      "compute": 688,
+      "memor": 689,
+      "plications": 690,
+      "checkpoint": 691,
+      "with": 692,
+      "within": 693,
+      "asks": 694,
+      "virtualization": 695,
+      "health": 696,
+      "called": 697,
+      "design": 698,
+      "manages": 699,
+      "manual": 700,
+      "operating": 701,
+      "ernal": 702,
+      "izations": 703,
+      "ically": 704,
+      "external": 705,
+      "enterprise": 706,
+      "training2": 707,
+      "training_text": 708,
+      "speed": 709,
+      "ancy": 710,
+      "throughput": 711,
+      "author": 712,
+      "reduces": 713,
+      "models": 714,
+      "learn": 715,
+      "learning": 716,
+      "downtime": 717,
+      "group": 718,
+      "redundancy": 719,
+      "controls": 720,
+      "simplifies": 721,
+      "after": 722,
+      "ruptions": 723,
+      "scalability": 724,
+      "interruptions": 725,
+      "authentication": 726,
+      "Applications": 727,
+      "factor": 728,
+      "store": 729,
+      "hypervisor": 730,
+      "protocols": 731,
+      "Availability": 732,
+      "Channel": 733,
+      "Distributed": 734,
+      "based": 735,
+      "ganizations": 736,
+      "gener": 737,
+      "migr": 738,
+      "ralized": 739,
+      "sistent": 740,
+      "procedures": 741,
+      "deploy": 742,
+      "memory": 743,
+      "10": 744,
+      "Center": 745,
+      "En": 746,
+      "FS": 747,
+      "Fund": 748,
+      "Mon": 749,
+      "NFS": 750,
+      "Red": 751,
+      "Wireless": 752,
+      "ament": 753,
+      "ame": 754,
+      "ative": 755,
+      "by": 756,
+      "ct": 757,
+      "ccess": 758,
+      "cid": 759,
+      "cloud": 760,
+      "cord": 761,
+      "ding": 762,
+      "dur": 763,
+      "distribut": 764,
+      "firewal": 765,
+      "gu": 766,
+      "gment": 767,
+      "gate": 768,
+      "ide": 769,
+      "idat": 770,
+      "iency": 771,
+      "kto": 772,
+      "lar": 773,
+      "las": 774,
+      "mb": 775,
+      "met": 776,
+      "mech": 777,
+      "nu": 778,
+      "pen": 779,
+      "run": 780,
+      "rics": 781,
+      "sing": 782,
+      "switch": 783,
+      "sion": 784,
+      "ten": 785,
+      "tasks": 786,
+      "vMo": 787,
+      "wh": 788,
+      "wth": 789,
+      "ward": 790,
+      "wireless": 791,
+      "ytes": 792,
+      "organizations": 793,
+      "ond": 794,
+      "erent": 795,
+      "incre": 796,
+      "anis": 797,
+      "remo": 798,
+      "regular": 799,
+      "record": 800,
+      "icate": 801,
+      "icant": 802,
+      "accid": 803,
+      "ental": 804,
+      "ently": 805,
+      "process": 806,
+      "dele": 807,
+      "depen": 808,
+      "than": 809,
+      "rest": 810,
+      "resil": 811,
+      "forward": 812,
+      "cost": 813,
+      "abytes": 814,
+      "conver": 815,
+      "toma": 816,
+      "persistent": 817,
+      "local": 818,
+      "location": 819,
+      "unauthor": 820,
+      "administr": 821,
+      "imin": 822,
+      "ize": 823,
+      "ffecti": 824,
+      "fferent": 825,
+      "modern": 826,
+      "deskto": 827,
+      "ource": 828,
+      "undant": 829,
+      "itical": 830,
+      "routing": 831,
+      "automa": 832,
+      "cluster": 833,
+      "logical": 834,
+      "managed": 835,
+      "environment": 836,
+      "IPv": 837,
+      "elimin": 838,
+      "ificant": 839,
+      "segment": 840,
+      "transfer": 841,
+      "vSwitches": 842,
+      "vSAN": 843,
+      "reliability": 844,
+      "Modern": 845,
+      "creates": 846,
+      "docu": 847,
+      "growth": 848,
+      "testing": 849,
+      "redundant": 850,
+      "configurations": 851,
+      "simplify": 852,
+      "Load": 853,
+      "different": 854,
+      "routes": 855,
+      "shared": 856,
+      "Fibre": 857,
+      "optim": 858,
+      "secure": 859,
+      "significant": 860,
+      "represent": 861,
+      "actices": 862,
+      "define": 863,
+      "restore": 864,
+      "consume": 865,
+      "minimal": 866,
+      "contains": 867,
+      "balancers": 868,
+      "predict": 869,
+      "identifies": 870,
+      "VLANs": 871,
+      "critical": 872,
+      "centralized": 873,
+      "frequently": 874,
+      "mission": 875,
+      "validat": 876,
+      "tically": 877,
+      "include": 878,
+      "inspect": 879,
+      "delivery": 880,
+      "continuity": 881,
+      "designed": 882,
+      "groups": 883,
+      "migrated": 884,
+      "Fundament": 885,
+      "Monitor": 886,
+      "Redundant": 887,
+      "during": 888,
+      "firewall": 889,
+      "gatew": 890,
+      "lash": 891,
+      "metrics": 892,
+      "mechanis": 893,
+      "single": 894,
+      "vMotion": 895,
+      "increas": 896,
+      "remote": 897,
+      "accidental": 898,
+      "deletion": 899,
+      "depend": 900,
+      "forwards": 901,
+      "locations": 902,
+      "unauthorized": 903,
+      "administration": 904,
+      "ffective": 905,
+      "desktop": 906,
+      "automatically": 907,
+      "segmentation": 908,
+      "optimization": 909,
+      "validates": 910,
+      "Fundamentals": 911,
+      "mechanisms": 912,
+      "25": 913,
+      "AC": 914,
+      "AS": 915,
+      "Ar": 916,
+      "Au": 917,
+      "DR": 918,
+      "Dis": 919,
+      "Emb": 920,
+      "Effective": 921,
+      "Fi": 922,
+      "File": 923,
+      "Graph": 924,
+      "HA": 925,
+      "IO": 926,
+      "Id": 927,
+      "Le": 928,
+      "Lan": 929,
+      "Latency": 930,
+      "MB": 931,
+      "Machin": 932,
+      "MAC": 933,
+      "NAS": 934,
+      "OSI": 935,
+      "PS": 936,
+      "Pr": 937,
+      "Per": 938,
+      "Pat": 939,
+      "Port": 940,
+      "Packet": 941,
+      "Res": 942,
+      "Sch": 943,
+      "SAN": 944,
+      "SMB": 945,
+      "To": 946,
+      "Tra": 947,
+      "Trans": 948,
+      "Users": 949,
+      "Wi": 950,
+      "bro": 951,
+      "blo": 952,
+      "bile": 953,
+      "best": 954,
+      "car": 955,
+      "cate": 956,
+      "cryp": 957,
+      "dr": 958,
+      "du": 959,
+      "dire": 960,
+      "ele": 961,
+      "effic": 962,
+      "equ": 963,
+      "eated": 964,
+      "fu": 965,
+      "fic": 966,
+      "fil": 967,
+      "fle": 968,
+      "file": 969,
+      "flash": 970,
+      "gg": 971,
+      "gre": 972,
+      "graph": 973,
+      "her": 974,
+      "ip": 975,
+      "ial": 976,
+      "ives": 977,
+      "ience": 978,
+      "ler": 979,
+      "len": 980,
+      "lic": 981,
+      "lig": 982,
+      "lim": 983,
+      "line": 984,
+      "mp": 985,
+      "mes": 986,
+      "mer": 987,
+      "mation": 988,
+      "mware": 989,
+      "ner": 990,
+      "next": 991,
+      "native": 992,
+      "ou": 993,
+      "oth": 994,
+      "ols": 995,
+      "oid": 996,
+      "ograph": 997,
+      "pre": 998,
+      "par": 999,
+      "press": 1000,
+      "peated": 1001,
+      "ries": 1002,
+      "sess": 1003,
+      "same": 1004,
+      "tt": 1005,
+      "ty": 1006,
+      "tern": 1007,
+      "tain": 1008,
+      "typ": 1009,
+      "vect": 1010,
+      "vul": 1011,
+      "vanc": 1012,
+      "vCenter": 1013,
+      "vmware": 1014,
+      "wer": 1015,
+      "word": 1016,
+      "wsers": 1017,
+      "wide": 1018,
+      "xib": 1019,
+      "ynam": 1020,
+      "ese": 1021,
+      "one": 1022,
+      "tic": 1023,
+      "ties": 1024,
+      "tiers": 1025,
+      "tific": 1026,
+      "ere": 1027,
+      "erstand": 1028,
+      "ink": 1029,
+      "ined": 1030,
+      "ances": 1031,
+      "ange": 1032,
+      "ensu": 1033,
+      "enance": 1034,
+      "enting": 1035,
+      "read": 1036,
+      "repeated": 1037,
+      "tional": 1038,
+      "sture": 1039,
+      "all": 1040,
+      "atten": 1041,
+      "its": 1042,
+      "ands": 1043,
+      "ace": 1044,
+      "ach": 1045,
+      "acce": 1046,
+      "ecks": 1047,
+      "ections": 1048,
+      "aggre": 1049,
+      "vities": 1050,
+      "delay": 1051,
+      "plans": 1052,
+      "thous": 1053,
+      "respon": 1054,
+      "edul": 1055,
+      "edding": 1056,
+      "ility": 1057,
+      "coll": 1058,
+      "rative": 1059,
+      "tures": 1060,
+      "tured": 1061,
+      "token": 1062,
+      "tomation": 1063,
+      "tools": 1064,
+      "cell": 1065,
+      "permission": 1066,
+      "formers": 1067,
+      "such": 1068,
+      "success": 1069,
+      "essenti": 1070,
+      "storage_training": 1071,
+      "admin": 1072,
+      "administrators": 1073,
+      "advanc": 1074,
+      "leve": 1075,
+      "leav": 1076,
+      "uses": 1077,
+      "compon": 1078,
+      "tradi": 1079,
+      "trained": 1080,
+      "change": 1081,
+      "witho": 1082,
+      "intel": 1083,
+      "ortages": 1084,
+      "connections": 1085,
+      "ailable": 1086,
+      "most": 1087,
+      "moves": 1088,
+      "mobile": 1089,
+      "uptime": 1090,
+      "quence": 1091,
+      "understand": 1092,
+      "avoid": 1093,
+      "available": 1094,
+      "communicate": 1095,
+      "polic": 1096,
+      "posture": 1097,
+      "entity": 1098,
+      "entering": 1099,
+      "protection": 1100,
+      "phere": 1101,
+      "context": 1102,
+      "Virtualization": 1103,
+      "frames": 1104,
+      "plement": 1105,
+      "structured": 1106,
+      "hosted": 1107,
+      "CPU": 1108,
+      "roughput": 1109,
+      "space": 1110,
+      "Databas": 1111,
+      "sequence": 1112,
+      "points": 1113,
+      "shortages": 1114,
+      "transit": 1115,
+      "transport": 1116,
+      "encrypts": 1117,
+      "Infer": 1118,
+      "ams": 1119,
+      "balance": 1120,
+      "istrative": 1121,
+      "vSphere": 1122,
+      "maintenance": 1123,
+      "geograph": 1124,
+      "practices": 1125,
+      "control": 1126,
+      "requirement": 1127,
+      "requirements": 1128,
+      "technology": 1129,
+      "Common": 1130,
+      "Compute": 1131,
+      "Logg": 1132,
+      "disks": 1133,
+      "disaster": 1134,
+      "excell": 1135,
+      "exchange": 1136,
+      "scalable": 1137,
+      "allows": 1138,
+      "router": 1139,
+      "tinuous": 1140,
+      "improvement": 1141,
+      "authenticate": 1142,
+      "Fiber": 1143,
+      "Regular": 1144,
+      "outages": 1145,
+      "patch": 1146,
+      "pattern": 1147,
+      "second": 1148,
+      "teams": 1149,
+      "times": 1150,
+      "represents": 1151,
+      "standard": 1152,
+      "activities": 1153,
+      "consump": 1154,
+      "minimize": 1155,
+      "predictions": 1156,
+      "identify": 1157,
+      "Contain": 1158,
+      "Continuous": 1159,
+      "These": 1160,
+      "Throughput": 1161,
+      "bound": 1162,
+      "bott": 1163,
+      "event": 1164,
+      "events": 1165,
+      "failure": 1166,
+      "failures": 1167,
+      "kenization": 1168,
+      "names": 1169,
+      "isolation": 1170,
+      "generates": 1171,
+      "deployed": 1172,
+      "deployment": 1173,
+      "100Gb": 1174,
+      "Encryp": 1175,
+      "ctly": 1176,
+      "distribute": 1177,
+      "guage": 1178,
+      "large": 1179,
+      "numer": 1180,
+      "while": 1181,
+      "regularly": 1182,
+      "processors": 1183,
+      "resilience": 1184,
+      "converts": 1185,
+      "IPv4": 1186,
+      "eliminates": 1187,
+      "document": 1188,
+      "Monitoring": 1189,
+      "gateway": 1190,
+      "increases": 1191,
+      "desktops": 1192,
+      "25Gb": 1193,
+      "Artific": 1194,
+      "Automation": 1195,
+      "Disaster": 1196,
+      "Embedding": 1197,
+      "Graphics": 1198,
+      "IOPS": 1199,
+      "Identity": 1200,
+      "Leaf": 1201,
+      "Language": 1202,
+      "Machine": 1203,
+      "Patch": 1204,
+      "Resource": 1205,
+      "Schedul": 1206,
+      "Tokenization": 1207,
+      "Training": 1208,
+      "Transformers": 1209,
+      "browsers": 1210,
+      "bloc": 1211,
+      "carries": 1212,
+      "drives": 1213,
+      "directly": 1214,
+      "elements": 1215,
+      "efficiency": 1216,
+      "equip": 1217,
+      "future": 1218,
+      "flexib": 1219,
+      "lerate": 1220,
+      "lenecks": 1221,
+      "ligence": 1222,
+      "nerabilities": 1223,
+      "other": 1224,
+      "pression": 1225,
+      "session": 1226,
+      "vectors": 1227,
+      "vulnerabilities": 1228,
+      "vmware_training": 1229,
+      "words": 1230,
+      "readable": 1231,
+      "attention": 1232,
+      "accelerate": 1233,
+      "aggreg": 1234,
+      "thousands": 1235,
+      "response": 1236,
+      "permissions": 1237,
+      "essential": 1238,
+      "administrative": 1239,
+      "advanced": 1240,
+      "level": 1241,
+      "leaving": 1242,
+      "component": 1243,
+      "traditional": 1244,
+      "without": 1245,
+      "intelligence": 1246,
+      "policies": 1247,
+      "Database": 1248,
+      "Inference": 1249,
+      "geographic": 1250,
+      "Logging": 1251,
+      "excellence": 1252,
+      "patterns": 1253,
+      "consumption": 1254,
+      "Container": 1255,
+      "bottlenecks": 1256,
+      "numeric": 1257,
+      "Artificial": 1258,
+      "Embeddings": 1259,
+      "Scheduler": 1260,
+      "equipment": 1261,
+      "flexibility": 1262,
+      "16": 1263,
+      "19": 1264,
+      "1Gb": 1265,
+      "10Gb": 1266,
+      "40Gb": 1267,
+      "A3": 1268,
+      "All": 1269,
+      "Access": 1270,
+      "BG": 1271,
+      "Best": 1272,
+      "Bandwidth": 1273,
+      "CI": 1274,
+      "Cs": 1275,
+      "Cent": 1276,
+      "Cap": 1277,
+      "Clu": 1278,
+      "Do": 1279,
+      "Ded": 1280,
+      "Dom": 1281,
+      "Dynam": 1282,
+      "Ea": 1283,
+      "Fail": 1284,
+      "Flash": 1285,
+      "Im": 1286,
+      "ICs": 1287,
+      "Jit": 1288,
+      "LS": 1289,
+      "Link": 1290,
+      "MP": 1291,
+      "Man": 1292,
+      "Ns": 1293,
+      "Nor": 1294,
+      "Next": 1295,
+      "Name": 1296,
+      "NICs": 1297,
+      "NMP": 1298,
+      "OS": 1299,
+      "Or": 1300,
+      "PF": 1301,
+      "PA3": 1302,
+      "PNs": 1303,
+      "Rou": 1304,
+      "Sh": 1305,
+      "Sp": 1306,
+      "Su": 1307,
+      "Ser": 1308,
+      "Sec": 1309,
+      "System": 1310,
+      "Scal": 1311,
+      "Switch": 1312,
+      "Sys": 1313,
+      "Switches": 1314,
+      "SSI": 1315,
+      "SNMP": 1316,
+      "Ter": 1317,
+      "TLS": 1318,
+      "Un": 1319,
+      "Use": 1320,
+      "VPNs": 1321,
+      "WPA3": 1322,
+      "aff": 1323,
+      "aul": 1324,
+      "amo": 1325,
+      "ays": 1326,
+      "amon": 1327,
+      "atic": 1328,
+      "bn": 1329,
+      "bet": 1330,
+      "ble": 1331,
+      "bles": 1332,
+      "cor": 1333,
+      "cli": 1334,
+      "card": 1335,
+      "cables": 1336,
+      "dro": 1337,
+      "dic": 1338,
+      "det": 1339,
+      "dist": 1340,
+      "dically": 1341,
+      "dynam": 1342,
+      "eg": 1343,
+      "ew": 1344,
+      "eat": 1345,
+      "ely": 1346,
+      "effective": 1347,
+      "each": 1348,
+      "fo": 1349,
+      "ful": 1350,
+      "four": 1351,
+      "firewalls": 1352,
+      "faster": 1353,
+      "feat": 1354,
+      "ger": 1355,
+      "get": 1356,
+      "gth": 1357,
+      "ged": 1358,
+      "gra": 1359,
+      "gig": 1360,
+      "hs": 1361,
+      "has": 1362,
+      "io": 1363,
+      "iation": 1364,
+      "ient": 1365,
+      "ired": 1366,
+      "iqu": 1367,
+      "kly": 1368,
+      "lon": 1369,
+      "lates": 1370,
+      "link": 1371,
+      "mu": 1372,
+      "mess": 1373,
+      "main": 1374,
+      "masks": 1375,
+      "menting": 1376,
+      "mits": 1377,
+      "non": 1378,
+      "nec": 1379,
+      "ot": 1380,
+      "off": 1381,
+      "olu": 1382,
+      "oct": 1383,
+      "pp": 1384,
+      "por": 1385,
+      "pet": 1386,
+      "ration": 1387,
+      "rat": 1388,
+      "rical": 1389,
+      "set": 1390,
+      "sof": 1391,
+      "sol": 1392,
+      "scop": 1393,
+      "snapshots": 1394,
+      "side": 1395,
+      "source": 1396,
+      "sou": 1397,
+      "tation": 1398,
+      "tware": 1399,
+      "trou": 1400,
+      "tating": 1401,
+      "trun": 1402,
+      "tach": 1403,
+      "uplication": 1404,
+      "ured": 1405,
+      "ven": 1406,
+      "var": 1407,
+      "vents": 1408,
+      "volu": 1409,
+      "wled": 1410,
+      "west": 1411,
+      "online": 1412,
+      "ermin": 1413,
+      "ines": 1414,
+      "inst": 1415,
+      "input": 1416,
+      "inline": 1417,
+      "inbound": 1418,
+      "indic": 1419,
+      "inside": 1420,
+      "another": 1421,
+      "enable": 1422,
+      "ength": 1423,
+      "reat": 1424,
+      "rema": 1425,
+      "ream": 1426,
+      "remain": 1427,
+      "stat": 1428,
+      "state": 1429,
+      "stream": 1430,
+      "ally": 1431,
+      "alled": 1432,
+      "role": 1433,
+      "rotating": 1434,
+      "ickly": 1435,
+      "ats": 1436,
+      "attach": 1437,
+      "ets": 1438,
+      "itec": 1439,
+      "ited": 1440,
+      "itative": 1441,
+      "andard": 1442,
+      "actual": 1443,
+      "entation": 1444,
+      "view": 1445,
+      "proble": 1446,
+      "del": 1447,
+      "dedu": 1448,
+      "ply": 1449,
+      "plies": 1450,
+      "plicate": 1451,
+      "threat": 1452,
+      "resul": 1453,
+      "coex": 1454,
+      "radi": 1455,
+      "consistent": 1456,
+      "toget": 1457,
+      "perio": 1458,
+      "issu": 1459,
+      "formats": 1460,
+      "ared": 1461,
+      "aring": 1462,
+      "arch": 1463,
+      "arts": 1464,
+      "suffic": 1465,
+      "verable": 1466,
+      "unt": 1467,
+      "uniqu": 1468,
+      "essary": 1469,
+      "comput": 1470,
+      "compression": 1471,
+      "import": 1472,
+      "imary": 1473,
+      "implement": 1474,
+      "ected": 1475,
+      "ectrical": 1476,
+      "reduc": 1477,
+      "datastore": 1478,
+      "strength": 1479,
+      "provided": 1480,
+      "ementing": 1481,
+      "assign": 1482,
+      "uld": 1483,
+      "integ": 1484,
+      "head": 1485,
+      "connection": 1486,
+      "tination": 1487,
+      "Static": 1488,
+      "Standard": 1489,
+      "hoot": 1490,
+      "often": 1491,
+      "upgra": 1492,
+      "descr": 1493,
+      "destination": 1494,
+      "many": 1495,
+      "quickly": 1496,
+      "supplies": 1497,
+      "undation": 1498,
+      "idating": 1499,
+      "tings": 1500,
+      "pool": 1501,
+      "power": 1502,
+      "ackno": 1503,
+      "dressing": 1504,
+      "ibes": 1505,
+      "live": 1506,
+      "liability": 1507,
+      "addressing": 1508,
+      "captures": 1509,
+      "request": 1510,
+      "required": 1511,
+      "hostnames": 1512,
+      "logically": 1513,
+      "spine": 1514,
+      "recoverable": 1515,
+      "electrical": 1516,
+      "layers": 1517,
+      "multifactor": 1518,
+      "separ": 1519,
+      "seven": 1520,
+      "term": 1521,
+      "terprise": 1522,
+      "terabytes": 1523,
+      "notation": 1524,
+      "sharing": 1525,
+      "translates": 1526,
+      "transmits": 1527,
+      "encrypting": 1528,
+      "ample": 1529,
+      "balances": 1530,
+      "configured": 1531,
+      "implementing": 1532,
+      "connected": 1533,
+      "Model": 1534,
+      "create": 1535,
+      "gements": 1536,
+      "presents": 1537,
+      "presentation": 1538,
+      "test": 1539,
+      "lower": 1540,
+      "controll": 1541,
+      "Addressing": 1542,
+      "Compon": 1543,
+      "Compression": 1544,
+      "Lower": 1545,
+      "disk": 1546,
+      "disrup": 1547,
+      "example": 1548,
+      "ruption": 1549,
+      "should": 1550,
+      "allowed": 1551,
+      "routers": 1552,
+      "interconnects": 1553,
+      "interfac": 1554,
+      "utilize": 1555,
+      "Apply": 1556,
+      "Replication": 1557,
+      "Review": 1558,
+      "Reliability": 1559,
+      "backups": 1560,
+      "optical": 1561,
+      "optic": 1562,
+      "ously": 1563,
+      "output": 1564,
+      "outbound": 1565,
+      "paths": 1566,
+      "signals": 1567,
+      "stores": 1568,
+      "stands": 1569,
+      "defaul": 1570,
+      "defines": 1571,
+      "restoration": 1572,
+      "restored": 1573,
+      "balancer": 1574,
+      "balancing": 1575,
+      "hyperconver": 1576,
+      "protocol": 1577,
+      "Multiple": 1578,
+      "cument": 1579,
+      "centers": 1580,
+      "frequency": 1581,
+      "mises": 1582,
+      "overall": 1583,
+      "overhead": 1584,
+      "packets": 1585,
+      "validating": 1586,
+      "including": 1587,
+      "inspects": 1588,
+      "deliver": 1589,
+      "continuously": 1590,
+      "isolate": 1591,
+      "isolated": 1592,
+      "designs": 1593,
+      "manually": 1594,
+      "speeds": 1595,
+      "authoritative": 1596,
+      "grouping": 1597,
+      "generation": 1598,
+      "generally": 1599,
+      "migration": 1600,
+      "Enterprise": 1601,
+      "distributes": 1602,
+      "guest": 1603,
+      "larger": 1604,
+      "mber": 1605,
+      "number": 1606,
+      "runs": 1607,
+      "when": 1608,
+      "ondary": 1609,
+      "records": 1610,
+      "processes": 1611,
+      "restarts": 1612,
+      "resiliency": 1613,
+      "costs": 1614,
+      "IPv6": 1615,
+      "eliminate": 1616,
+      "transferred": 1617,
+      "documenting": 1618,
+      "significantly": 1619,
+      "representation": 1620,
+      "predictable": 1621,
+      "gateways": 1622,
+      "increase": 1623,
+      "DRS": 1624,
+      "Practices": 1625,
+      "Primary": 1626,
+      "Perform": 1627,
+      "Performance": 1628,
+      "SANs": 1629,
+      "duplicate": 1630,
+      "files": 1631,
+      "filter": 1632,
+      "limits": 1633,
+      "limited": 1634,
+      "prevents": 1635,
+      "premises": 1636,
+      "part": 1637,
+      "types": 1638,
+      "typically": 1639,
+      "widely": 1640,
+      "ensure": 1641,
+      "ensures": 1642,
+      "collects": 1643,
+      "collection": 1644,
+      "successful": 1645,
+      "patches": 1646,
+      "secondary": 1647,
+      "standardized": 1648,
+      "Encrypt": 1649,
+      "Encryption": 1650,
+      "block": 1651,
+      "blocks": 1652,
+      "sessions": 1653,
+      "aggregation": 1654,
+      "aggregates": 1655,
+      "168": 1656,
+      "192": 1657,
+      "BGP": 1658,
+      "CIDR": 1659,
+      "Centralized": 1660,
+      "Capacity": 1661,
+      "Clusters": 1662,
+      "Document": 1663,
+      "Deduplication": 1664,
+      "Domain": 1665,
+      "Dynamic": 1666,
+      "East": 1667,
+      "Failover": 1668,
+      "Implement": 1669,
+      "Jitter": 1670,
+      "Many": 1671,
+      "North": 1672,
+      "OSPF": 1673,
+      "Organizations": 1674,
+      "Routing": 1675,
+      "Shared": 1676,
+      "Spine": 1677,
+      "Subn": 1678,
+      "Server": 1679,
+      "Secondary": 1680,
+      "Scalability": 1681,
+      "Switching": 1682,
+      "Syslog": 1683,
+      "SSID": 1684,
+      "Terms": 1685,
+      "Unmanaged": 1686,
+      "affected": 1687,
+      "amount": 1688,
+      "among": 1689,
+      "better": 1690,
+      "bleshoot": 1691,
+      "corruption": 1692,
+      "clients": 1693,
+      "dropp": 1694,
+      "determin": 1695,
+      "distances": 1696,
+      "dynamically": 1697,
+      "foundation": 1698,
+      "features": 1699,
+      "gigabytes": 1700,
+      "long": 1701,
+      "much": 1702,
+      "messages": 1703,
+      "necessary": 1704,
+      "offers": 1705,
+      "octets": 1706,
+      "portions": 1707,
+      "petabytes": 1708,
+      "rather": 1709,
+      "settings": 1710,
+      "software": 1711,
+      "solid": 1712,
+      "scope": 1713,
+      "south": 1714,
+      "troubleshoot": 1715,
+      "trunk": 1716,
+      "variation": 1717,
+      "volume": 1718,
+      "wledgements": 1719,
+      "installed": 1720,
+      "indicates": 1721,
+      "remaining": 1722,
+      "status": 1723,
+      "streaming": 1724,
+      "attached": 1725,
+      "itectures": 1726,
+      "problems": 1727,
+      "deduplication": 1728,
+      "results": 1729,
+      "coexist": 1730,
+      "radio": 1731,
+      "together": 1732,
+      "periodically": 1733,
+      "issues": 1734,
+      "architectures": 1735,
+      "sufficient": 1736,
+      "uniquely": 1737,
+      "computer": 1738,
+      "important": 1739,
+      "reduction": 1740,
+      "strengthens": 1741,
+      "assigns": 1742,
+      "integration": 1743,
+      "connectionless": 1744,
+      "upgrades": 1745,
+      "describes": 1746,
+      "pooling": 1747,
+      "acknowledgements": 1748,
+      "separate": 1749,
+      "controllers": 1750,
+      "Components": 1751,
+      "disruptive": 1752,
+      "interface": 1753,
+      "default": 1754,
+      "hyperconverged": 1755,
+      "Subnet": 1756,
+      "dropped": 1757,
+      "determine": 1758
+    },
+    "merges": [
+      [
+        "e",
+        "s"
+      ],
+      [
+        "o",
+        "r"
+      ],
+      [
+        "o",
+        "n"
+      ],
+      [
+        "t",
+        "i"
+      ],
+      [
+        "e",
+        "r"
+      ],
+      [
+        "i",
+        "n"
+      ],
+      [
+        "a",
+        "n"
+      ],
+      [
+        "e",
+        "n"
+      ],
+      [
+        "r",
+        "e"
+      ],
+      [
+        "ti",
+        "on"
+      ],
+      [
+        "s",
+        "t"
+      ],
+      [
+        "a",
+        "l"
+      ],
+      [
+        "r",
+        "o"
+      ],
+      [
+        "i",
+        "c"
+      ],
+      [
+        "a",
+        "tion"
+      ],
+      [
+        "a",
+        "t"
+      ],
+      [
+        "e",
+        "t"
+      ],
+      [
+        "i",
+        "t"
+      ],
+      [
+        "an",
+        "d"
+      ],
+      [
+        "a",
+        "c"
+      ],
+      [
+        "et",
+        "w"
+      ],
+      [
+        "e",
+        "c"
+      ],
+      [
+        "or",
+        "k"
+      ],
+      [
+        "en",
+        "t"
+      ],
+      [
+        "a",
+        "g"
+      ],
+      [
+        "v",
+        "i"
+      ],
+      [
+        "p",
+        "ro"
+      ],
+      [
+        "etw",
+        "ork"
+      ],
+      [
+        "d",
+        "e"
+      ],
+      [
+        "p",
+        "l"
+      ],
+      [
+        "ag",
+        "e"
+      ],
+      [
+        "in",
+        "g"
+      ],
+      [
+        "t",
+        "h"
+      ],
+      [
+        "r",
+        "es"
+      ],
+      [
+        "f",
+        "or"
+      ],
+      [
+        "e",
+        "d"
+      ],
+      [
+        "i",
+        "l"
+      ],
+      [
+        "c",
+        "o"
+      ],
+      [
+        "r",
+        "a"
+      ],
+      [
+        "or",
+        "age"
+      ],
+      [
+        "it",
+        "y"
+      ],
+      [
+        "a",
+        "b"
+      ],
+      [
+        "c",
+        "on"
+      ],
+      [
+        "n",
+        "etwork"
+      ],
+      [
+        "t",
+        "u"
+      ],
+      [
+        "t",
+        "o"
+      ],
+      [
+        "c",
+        "e"
+      ],
+      [
+        "p",
+        "er"
+      ],
+      [
+        "l",
+        "o"
+      ],
+      [
+        "s",
+        "er"
+      ],
+      [
+        "ic",
+        "ation"
+      ],
+      [
+        "i",
+        "s"
+      ],
+      [
+        "for",
+        "m"
+      ],
+      [
+        "#",
+        "#"
+      ],
+      [
+        "=",
+        "="
+      ],
+      [
+        "a",
+        "re"
+      ],
+      [
+        "a",
+        "r"
+      ],
+      [
+        "u",
+        "r"
+      ],
+      [
+        "s",
+        "u"
+      ],
+      [
+        "v",
+        "er"
+      ],
+      [
+        "a",
+        "p"
+      ],
+      [
+        "m",
+        "ent"
+      ],
+      [
+        "u",
+        "n"
+      ],
+      [
+        "es",
+        "s"
+      ],
+      [
+        "st",
+        "orage"
+      ],
+      [
+        "tu",
+        "al"
+      ],
+      [
+        "d",
+        "at"
+      ],
+      [
+        "r",
+        "tual"
+      ],
+      [
+        "a",
+        "d"
+      ],
+      [
+        "pro",
+        "vi"
+      ],
+      [
+        "l",
+        "e"
+      ],
+      [
+        "u",
+        "s"
+      ],
+      [
+        "co",
+        "m"
+      ],
+      [
+        "i",
+        "g"
+      ],
+      [
+        "i",
+        "m"
+      ],
+      [
+        "ec",
+        "t"
+      ],
+      [
+        "m",
+        "e"
+      ],
+      [
+        "t",
+        "ra"
+      ],
+      [
+        "u",
+        "t"
+      ],
+      [
+        "pl",
+        "ication"
+      ],
+      [
+        "c",
+        "h"
+      ],
+      [
+        "re",
+        "d"
+      ],
+      [
+        "dat",
+        "a"
+      ],
+      [
+        "h",
+        "in"
+      ],
+      [
+        "l",
+        "y"
+      ],
+      [
+        "ab",
+        "il"
+      ],
+      [
+        "i",
+        "z"
+      ],
+      [
+        "st",
+        "r"
+      ],
+      [
+        "an",
+        "ce"
+      ],
+      [
+        "provi",
+        "de"
+      ],
+      [
+        "com",
+        "m"
+      ],
+      [
+        "e",
+        "m"
+      ],
+      [
+        "f",
+        "f"
+      ],
+      [
+        "w",
+        "it"
+      ],
+      [
+        "ac",
+        "hin"
+      ],
+      [
+        "a",
+        "s"
+      ],
+      [
+        "u",
+        "l"
+      ],
+      [
+        "v",
+        "ic"
+      ],
+      [
+        "x",
+        "t"
+      ],
+      [
+        "y",
+        "st"
+      ],
+      [
+        "in",
+        "t"
+      ],
+      [
+        "vi",
+        "rtual"
+      ],
+      [
+        "yst",
+        "em"
+      ],
+      [
+        "h",
+        "e"
+      ],
+      [
+        "m",
+        "achin"
+      ],
+      [
+        "s",
+        "ystem"
+      ],
+      [
+        "or",
+        "t"
+      ],
+      [
+        "con",
+        "n"
+      ],
+      [
+        "v",
+        "e"
+      ],
+      [
+        "w",
+        "are"
+      ],
+      [
+        "form",
+        "ance"
+      ],
+      [
+        "abil",
+        "ity"
+      ],
+      [
+        "i",
+        "re"
+      ],
+      [
+        "ti",
+        "n"
+      ],
+      [
+        "per",
+        "formance"
+      ],
+      [
+        "##",
+        "#"
+      ],
+      [
+        "ap",
+        "plication"
+      ],
+      [
+        "S",
+        "t"
+      ],
+      [
+        "N",
+        "etwork"
+      ],
+      [
+        "a",
+        "il"
+      ],
+      [
+        "c",
+        "ess"
+      ],
+      [
+        "h",
+        "o"
+      ],
+      [
+        "i",
+        "es"
+      ],
+      [
+        "m",
+        "o"
+      ],
+      [
+        "o",
+        "f"
+      ],
+      [
+        "p",
+        "ort"
+      ],
+      [
+        "u",
+        "p"
+      ],
+      [
+        "ser",
+        "ver"
+      ],
+      [
+        "c",
+        "al"
+      ],
+      [
+        "d",
+        "es"
+      ],
+      [
+        "m",
+        "an"
+      ],
+      [
+        "o",
+        "per"
+      ],
+      [
+        "o",
+        "ur"
+      ],
+      [
+        "en",
+        "c"
+      ],
+      [
+        "system",
+        "s"
+      ],
+      [
+        "St",
+        "orage"
+      ],
+      [
+        "c",
+        "es"
+      ],
+      [
+        "l",
+        "s"
+      ],
+      [
+        "er",
+        "n"
+      ],
+      [
+        "iz",
+        "ation"
+      ],
+      [
+        "ff",
+        "ic"
+      ],
+      [
+        "server",
+        "s"
+      ],
+      [
+        "q",
+        "u"
+      ],
+      [
+        "E",
+        "N"
+      ],
+      [
+        "m",
+        "in"
+      ],
+      [
+        "er",
+        "s"
+      ],
+      [
+        "su",
+        "p"
+      ],
+      [
+        "un",
+        "d"
+      ],
+      [
+        "wit",
+        "ch"
+      ],
+      [
+        "vic",
+        "es"
+      ],
+      [
+        "M",
+        "ware"
+      ],
+      [
+        "V",
+        "Mware"
+      ],
+      [
+        "a",
+        "v"
+      ],
+      [
+        "i",
+        "d"
+      ],
+      [
+        "i",
+        "ti"
+      ],
+      [
+        "i",
+        "str"
+      ],
+      [
+        "y",
+        "s"
+      ],
+      [
+        "in",
+        "ing"
+      ],
+      [
+        "th",
+        "e"
+      ],
+      [
+        "res",
+        "s"
+      ],
+      [
+        "res",
+        "our"
+      ],
+      [
+        "network",
+        "s"
+      ],
+      [
+        "tra",
+        "ffic"
+      ],
+      [
+        "comm",
+        "un"
+      ],
+      [
+        "machin",
+        "es"
+      ],
+      [
+        "tin",
+        "g"
+      ],
+      [
+        "oper",
+        "ation"
+      ],
+      [
+        "sup",
+        "port"
+      ],
+      [
+        "p",
+        "o"
+      ],
+      [
+        "ro",
+        "u"
+      ],
+      [
+        "ic",
+        "al"
+      ],
+      [
+        "ac",
+        "k"
+      ],
+      [
+        "ac",
+        "cess"
+      ],
+      [
+        "application",
+        "s"
+      ],
+      [
+        "a",
+        "in"
+      ],
+      [
+        "d",
+        "ress"
+      ],
+      [
+        "e",
+        "xt"
+      ],
+      [
+        "i",
+        "b"
+      ],
+      [
+        "l",
+        "i"
+      ],
+      [
+        "p",
+        "ut"
+      ],
+      [
+        "en",
+        "ti"
+      ],
+      [
+        "at",
+        "e"
+      ],
+      [
+        "ec",
+        "ur"
+      ],
+      [
+        "ent",
+        "er"
+      ],
+      [
+        "pro",
+        "t"
+      ],
+      [
+        "im",
+        "pro"
+      ],
+      [
+        "ect",
+        "s"
+      ],
+      [
+        "ail",
+        "ability"
+      ],
+      [
+        "commun",
+        "ication"
+      ],
+      [
+        "ecur",
+        "ity"
+      ],
+      [
+        "V",
+        "i"
+      ],
+      [
+        "a",
+        "su"
+      ],
+      [
+        "l",
+        "u"
+      ],
+      [
+        "m",
+        "on"
+      ],
+      [
+        "p",
+        "h"
+      ],
+      [
+        "s",
+        "s"
+      ],
+      [
+        "u",
+        "c"
+      ],
+      [
+        "it",
+        "or"
+      ],
+      [
+        "ab",
+        "le"
+      ],
+      [
+        "con",
+        "t"
+      ],
+      [
+        "ad",
+        "dress"
+      ],
+      [
+        "me",
+        "asu"
+      ],
+      [
+        "tra",
+        "ining"
+      ],
+      [
+        "ul",
+        "ti"
+      ],
+      [
+        "witch",
+        "es"
+      ],
+      [
+        "Vi",
+        "rtual"
+      ],
+      [
+        "a",
+        "u"
+      ],
+      [
+        "b",
+        "etw"
+      ],
+      [
+        "c",
+        "ap"
+      ],
+      [
+        "e",
+        "en"
+      ],
+      [
+        "f",
+        "ra"
+      ],
+      [
+        "v",
+        "es"
+      ],
+      [
+        "y",
+        "p"
+      ],
+      [
+        "an",
+        "s"
+      ],
+      [
+        "re",
+        "qu"
+      ],
+      [
+        "pl",
+        "e"
+      ],
+      [
+        "tu",
+        "re"
+      ],
+      [
+        "ver",
+        "y"
+      ],
+      [
+        "ment",
+        "s"
+      ],
+      [
+        "str",
+        "uc"
+      ],
+      [
+        "ho",
+        "st"
+      ],
+      [
+        "betw",
+        "een"
+      ],
+      [
+        "C",
+        "P"
+      ],
+      [
+        "C",
+        "U"
+      ],
+      [
+        "D",
+        "O"
+      ],
+      [
+        "F",
+        "I"
+      ],
+      [
+        "L",
+        "E"
+      ],
+      [
+        "M",
+        "EN"
+      ],
+      [
+        "a",
+        "y"
+      ],
+      [
+        "c",
+        "an"
+      ],
+      [
+        "c",
+        "lu"
+      ],
+      [
+        "g",
+        "h"
+      ],
+      [
+        "l",
+        "p"
+      ],
+      [
+        "m",
+        "a"
+      ],
+      [
+        "t",
+        "xt"
+      ],
+      [
+        "u",
+        "ser"
+      ],
+      [
+        "ec",
+        "ti"
+      ],
+      [
+        "lo",
+        "g"
+      ],
+      [
+        "==",
+        "="
+      ],
+      [
+        "==",
+        "==="
+      ],
+      [
+        "ar",
+        "d"
+      ],
+      [
+        "ig",
+        "h"
+      ],
+      [
+        "comm",
+        "on"
+      ],
+      [
+        "he",
+        "lp"
+      ],
+      [
+        "man",
+        "age"
+      ],
+      [
+        "enc",
+        "y"
+      ],
+      [
+        "rou",
+        "gh"
+      ],
+      [
+        "CU",
+        "MEN"
+      ],
+      [
+        "DO",
+        "CUMEN"
+      ],
+      [
+        "FI",
+        "LE"
+      ],
+      [
+        "DOCUMEN",
+        "T"
+      ],
+      [
+        "r",
+        "on"
+      ],
+      [
+        "r",
+        "yp"
+      ],
+      [
+        "r",
+        "ans"
+      ],
+      [
+        "s",
+        "p"
+      ],
+      [
+        "t",
+        "s"
+      ],
+      [
+        "or",
+        "s"
+      ],
+      [
+        "an",
+        "c"
+      ],
+      [
+        "en",
+        "vi"
+      ],
+      [
+        "re",
+        "co"
+      ],
+      [
+        "lo",
+        "ad"
+      ],
+      [
+        "provi",
+        "des"
+      ],
+      [
+        "av",
+        "ailability"
+      ],
+      [
+        "resour",
+        "ces"
+      ],
+      [
+        "mon",
+        "itor"
+      ],
+      [
+        "fra",
+        "struc"
+      ],
+      [
+        "common",
+        "ly"
+      ],
+      [
+        "envi",
+        "ron"
+      ],
+      [
+        "frastruc",
+        "ture"
+      ],
+      [
+        "D",
+        "at"
+      ],
+      [
+        "I",
+        "P"
+      ],
+      [
+        "e",
+        "l"
+      ],
+      [
+        "i",
+        "f"
+      ],
+      [
+        "l",
+        "ay"
+      ],
+      [
+        "m",
+        "ulti"
+      ],
+      [
+        "s",
+        "e"
+      ],
+      [
+        "s",
+        "witches"
+      ],
+      [
+        "t",
+        "er"
+      ],
+      [
+        "u",
+        "d"
+      ],
+      [
+        "w",
+        "ork"
+      ],
+      [
+        "ti",
+        "me"
+      ],
+      [
+        "in",
+        "form"
+      ],
+      [
+        "an",
+        "t"
+      ],
+      [
+        "en",
+        "ce"
+      ],
+      [
+        "ro",
+        "ss"
+      ],
+      [
+        "at",
+        "es"
+      ],
+      [
+        "at",
+        "form"
+      ],
+      [
+        "ac",
+        "ross"
+      ],
+      [
+        "ec",
+        "h"
+      ],
+      [
+        "de",
+        "vices"
+      ],
+      [
+        "pl",
+        "atform"
+      ],
+      [
+        "th",
+        "rough"
+      ],
+      [
+        "lo",
+        "ud"
+      ],
+      [
+        "min",
+        "istr"
+      ],
+      [
+        "operation",
+        "al"
+      ],
+      [
+        "po",
+        "int"
+      ],
+      [
+        "au",
+        "th"
+      ],
+      [
+        "reco",
+        "very"
+      ],
+      [
+        "work",
+        "load"
+      ],
+      [
+        "inform",
+        "ation"
+      ],
+      [
+        "A",
+        "N"
+      ],
+      [
+        "T",
+        "he"
+      ],
+      [
+        "f",
+        "ro"
+      ],
+      [
+        "k",
+        "s"
+      ],
+      [
+        "n",
+        "o"
+      ],
+      [
+        "n",
+        "ing"
+      ],
+      [
+        "s",
+        "h"
+      ],
+      [
+        "s",
+        "ecurity"
+      ],
+      [
+        "t",
+        "or"
+      ],
+      [
+        "t",
+        "rans"
+      ],
+      [
+        "v",
+        "ity"
+      ],
+      [
+        "w",
+        "al"
+      ],
+      [
+        "tion",
+        "s"
+      ],
+      [
+        "ag",
+        "es"
+      ],
+      [
+        "ig",
+        "n"
+      ],
+      [
+        "red",
+        "u"
+      ],
+      [
+        "vic",
+        "e"
+      ],
+      [
+        "machin",
+        "e"
+      ],
+      [
+        "conn",
+        "ecti"
+      ],
+      [
+        "ire",
+        "wal"
+      ],
+      [
+        "mo",
+        "de"
+      ],
+      [
+        "enc",
+        "ryp"
+      ],
+      [
+        "ack",
+        "up"
+      ],
+      [
+        "impro",
+        "ves"
+      ],
+      [
+        "multi",
+        "ple"
+      ],
+      [
+        "platform",
+        "s"
+      ],
+      [
+        "fro",
+        "m"
+      ],
+      [
+        "connecti",
+        "vity"
+      ],
+      [
+        "D",
+        "N"
+      ],
+      [
+        "E",
+        "th"
+      ],
+      [
+        "I",
+        "n"
+      ],
+      [
+        "a",
+        "m"
+      ],
+      [
+        "b",
+        "al"
+      ],
+      [
+        "b",
+        "us"
+      ],
+      [
+        "f",
+        "ig"
+      ],
+      [
+        "i",
+        "st"
+      ],
+      [
+        "v",
+        "S"
+      ],
+      [
+        "in",
+        "ess"
+      ],
+      [
+        "en",
+        "s"
+      ],
+      [
+        "re",
+        "li"
+      ],
+      [
+        "st",
+        "er"
+      ],
+      [
+        "at",
+        "ency"
+      ],
+      [
+        "ac",
+        "ity"
+      ],
+      [
+        "ent",
+        "s"
+      ],
+      [
+        "il",
+        "e"
+      ],
+      [
+        "con",
+        "fig"
+      ],
+      [
+        "ser",
+        "vices"
+      ],
+      [
+        "le",
+        "ar"
+      ],
+      [
+        "im",
+        "pl"
+      ],
+      [
+        "iz",
+        "ed"
+      ],
+      [
+        "conn",
+        "ect"
+      ],
+      [
+        "ern",
+        "et"
+      ],
+      [
+        "ys",
+        "ical"
+      ],
+      [
+        "ph",
+        "ysical"
+      ],
+      [
+        "address",
+        "es"
+      ],
+      [
+        "measu",
+        "res"
+      ],
+      [
+        "host",
+        "s"
+      ],
+      [
+        "ma",
+        "int"
+      ],
+      [
+        "manage",
+        "ment"
+      ],
+      [
+        "environ",
+        "ments"
+      ],
+      [
+        "Dat",
+        "a"
+      ],
+      [
+        "workload",
+        "s"
+      ],
+      [
+        "DN",
+        "S"
+      ],
+      [
+        "Eth",
+        "ernet"
+      ],
+      [
+        "bus",
+        "iness"
+      ],
+      [
+        "C",
+        "loud"
+      ],
+      [
+        "G",
+        "b"
+      ],
+      [
+        "H",
+        "igh"
+      ],
+      [
+        "M",
+        "o"
+      ],
+      [
+        "S",
+        "I"
+      ],
+      [
+        "c",
+        "re"
+      ],
+      [
+        "c",
+        "ation"
+      ],
+      [
+        "d",
+        "o"
+      ],
+      [
+        "g",
+        "e"
+      ],
+      [
+        "g",
+        "ro"
+      ],
+      [
+        "i",
+        "on"
+      ],
+      [
+        "l",
+        "ess"
+      ],
+      [
+        "o",
+        "m"
+      ],
+      [
+        "p",
+        "r"
+      ],
+      [
+        "p",
+        "res"
+      ],
+      [
+        "s",
+        "ens"
+      ],
+      [
+        "s",
+        "impl"
+      ],
+      [
+        "t",
+        "es"
+      ],
+      [
+        "t",
+        "ech"
+      ],
+      [
+        "u",
+        "re"
+      ],
+      [
+        "u",
+        "res"
+      ],
+      [
+        "in",
+        "e"
+      ],
+      [
+        "at",
+        "ors"
+      ],
+      [
+        "th",
+        "at"
+      ],
+      [
+        "ra",
+        "ys"
+      ],
+      [
+        "ab",
+        "as"
+      ],
+      [
+        "lo",
+        "w"
+      ],
+      [
+        "ar",
+        "rays"
+      ],
+      [
+        "ur",
+        "ation"
+      ],
+      [
+        "us",
+        "e"
+      ],
+      [
+        "us",
+        "ing"
+      ],
+      [
+        "us",
+        "ed"
+      ],
+      [
+        "red",
+        "und"
+      ],
+      [
+        "abil",
+        "iti"
+      ],
+      [
+        "Network",
+        "ing"
+      ],
+      [
+        "iti",
+        "ve"
+      ],
+      [
+        "istr",
+        "ib"
+      ],
+      [
+        "prot",
+        "ects"
+      ],
+      [
+        "communication",
+        "s"
+      ],
+      [
+        "cont",
+        "ro"
+      ],
+      [
+        "cap",
+        "acity"
+      ],
+      [
+        "requ",
+        "ire"
+      ],
+      [
+        "monitor",
+        "ing"
+      ],
+      [
+        "lay",
+        "er"
+      ],
+      [
+        "ministr",
+        "ators"
+      ],
+      [
+        "no",
+        "log"
+      ],
+      [
+        "config",
+        "uration"
+      ],
+      [
+        "sens",
+        "itive"
+      ],
+      [
+        "simpl",
+        "if"
+      ],
+      [
+        "tech",
+        "nolog"
+      ],
+      [
+        "abiliti",
+        "es"
+      ],
+      [
+        "istrib",
+        "ut"
+      ],
+      [
+        "A",
+        "R"
+      ],
+      [
+        "A",
+        "d"
+      ],
+      [
+        "C",
+        "om"
+      ],
+      [
+        "E",
+        "S"
+      ],
+      [
+        "L",
+        "o"
+      ],
+      [
+        "S",
+        "T"
+      ],
+      [
+        "S",
+        "ecurity"
+      ],
+      [
+        "X",
+        "i"
+      ],
+      [
+        "a",
+        "f"
+      ],
+      [
+        "a",
+        "ting"
+      ],
+      [
+        "c",
+        "enter"
+      ],
+      [
+        "d",
+        "i"
+      ],
+      [
+        "d",
+        "is"
+      ],
+      [
+        "d",
+        "ern"
+      ],
+      [
+        "e",
+        "x"
+      ],
+      [
+        "l",
+        "l"
+      ],
+      [
+        "l",
+        "es"
+      ],
+      [
+        "l",
+        "ed"
+      ],
+      [
+        "l",
+        "atency"
+      ],
+      [
+        "o",
+        "l"
+      ],
+      [
+        "r",
+        "up"
+      ],
+      [
+        "s",
+        "ho"
+      ],
+      [
+        "s",
+        "cal"
+      ],
+      [
+        "t",
+        "ext"
+      ],
+      [
+        "u",
+        "ti"
+      ],
+      [
+        "es",
+        "t"
+      ],
+      [
+        "ti",
+        "ve"
+      ],
+      [
+        "st",
+        "ers"
+      ],
+      [
+        "al",
+        "low"
+      ],
+      [
+        "ro",
+        "ut"
+      ],
+      [
+        "at",
+        "ed"
+      ],
+      [
+        "co",
+        "p"
+      ],
+      [
+        "are",
+        "a"
+      ],
+      [
+        "int",
+        "er"
+      ],
+      [
+        "conn",
+        "ects"
+      ],
+      [
+        "ire",
+        "less"
+      ],
+      [
+        "tin",
+        "u"
+      ],
+      [
+        "EN",
+        "D"
+      ],
+      [
+        "resour",
+        "ce"
+      ],
+      [
+        "operation",
+        "s"
+      ],
+      [
+        "ack",
+        "et"
+      ],
+      [
+        "put",
+        "e"
+      ],
+      [
+        "prot",
+        "ect"
+      ],
+      [
+        "impro",
+        "ve"
+      ],
+      [
+        "measu",
+        "red"
+      ],
+      [
+        "user",
+        "s"
+      ],
+      [
+        "help",
+        "s"
+      ],
+      [
+        "auth",
+        "enti"
+      ],
+      [
+        "sh",
+        "are"
+      ],
+      [
+        "irewal",
+        "ls"
+      ],
+      [
+        "encryp",
+        "tion"
+      ],
+      [
+        "In",
+        "frastructure"
+      ],
+      [
+        "maint",
+        "ain"
+      ],
+      [
+        "AR",
+        "T"
+      ],
+      [
+        "ES",
+        "Xi"
+      ],
+      [
+        "ST",
+        "ART"
+      ],
+      [
+        "uti",
+        "l"
+      ],
+      [
+        "A",
+        "p"
+      ],
+      [
+        "D",
+        "H"
+      ],
+      [
+        "F",
+        "ib"
+      ],
+      [
+        "F",
+        "irewalls"
+      ],
+      [
+        "R",
+        "e"
+      ],
+      [
+        "T",
+        "CP"
+      ],
+      [
+        "a",
+        "ster"
+      ],
+      [
+        "b",
+        "e"
+      ],
+      [
+        "b",
+        "ackup"
+      ],
+      [
+        "f",
+        "er"
+      ],
+      [
+        "f",
+        "ac"
+      ],
+      [
+        "g",
+        "ul"
+      ],
+      [
+        "h",
+        "y"
+      ],
+      [
+        "h",
+        "ard"
+      ],
+      [
+        "h",
+        "igh"
+      ],
+      [
+        "m",
+        "s"
+      ],
+      [
+        "n",
+        "ap"
+      ],
+      [
+        "o",
+        "p"
+      ],
+      [
+        "o",
+        "us"
+      ],
+      [
+        "o",
+        "ut"
+      ],
+      [
+        "p",
+        "on"
+      ],
+      [
+        "p",
+        "at"
+      ],
+      [
+        "p",
+        "red"
+      ],
+      [
+        "s",
+        "ec"
+      ],
+      [
+        "s",
+        "ign"
+      ],
+      [
+        "t",
+        "e"
+      ],
+      [
+        "w",
+        "id"
+      ],
+      [
+        "or",
+        "d"
+      ],
+      [
+        "ti",
+        "m"
+      ],
+      [
+        "in",
+        "to"
+      ],
+      [
+        "in",
+        "frastructure"
+      ],
+      [
+        "an",
+        "ning"
+      ],
+      [
+        "re",
+        "pres"
+      ],
+      [
+        "st",
+        "or"
+      ],
+      [
+        "st",
+        "and"
+      ],
+      [
+        "ic",
+        "s"
+      ],
+      [
+        "and",
+        "wid"
+      ],
+      [
+        "ac",
+        "ti"
+      ],
+      [
+        "pro",
+        "to"
+      ],
+      [
+        "de",
+        "f"
+      ],
+      [
+        "pl",
+        "anning"
+      ],
+      [
+        "res",
+        "tor"
+      ],
+      [
+        "ab",
+        "les"
+      ],
+      [
+        "con",
+        "su"
+      ],
+      [
+        "network",
+        "ing"
+      ],
+      [
+        "ser",
+        "vice"
+      ],
+      [
+        "is",
+        "e"
+      ],
+      [
+        "dat",
+        "abas"
+      ],
+      [
+        "min",
+        "im"
+      ],
+      [
+        "id",
+        "enti"
+      ],
+      [
+        "support",
+        "s"
+      ],
+      [
+        "cont",
+        "ain"
+      ],
+      [
+        "cap",
+        "abilities"
+      ],
+      [
+        "clu",
+        "sters"
+      ],
+      [
+        "redu",
+        "ce"
+      ],
+      [
+        "mode",
+        "l"
+      ],
+      [
+        "bal",
+        "anc"
+      ],
+      [
+        "reli",
+        "able"
+      ],
+      [
+        "pr",
+        "ise"
+      ],
+      [
+        "technolog",
+        "ies"
+      ],
+      [
+        "Ad",
+        "ministrators"
+      ],
+      [
+        "sho",
+        "ts"
+      ],
+      [
+        "cop",
+        "ies"
+      ],
+      [
+        "util",
+        "ization"
+      ],
+      [
+        "DH",
+        "CP"
+      ],
+      [
+        "gul",
+        "ar"
+      ],
+      [
+        "hy",
+        "per"
+      ],
+      [
+        "hard",
+        "ware"
+      ],
+      [
+        "nap",
+        "shots"
+      ],
+      [
+        "pred",
+        "ic"
+      ],
+      [
+        "andwid",
+        "th"
+      ],
+      [
+        "proto",
+        "co"
+      ],
+      [
+        "databas",
+        "es"
+      ],
+      [
+        "identi",
+        "f"
+      ],
+      [
+        "0",
+        "Gb"
+      ],
+      [
+        "A",
+        "n"
+      ],
+      [
+        "A",
+        "v"
+      ],
+      [
+        "B",
+        "ackup"
+      ],
+      [
+        "C",
+        "h"
+      ],
+      [
+        "C",
+        "on"
+      ],
+      [
+        "C",
+        "SI"
+      ],
+      [
+        "D",
+        "P"
+      ],
+      [
+        "D",
+        "istribut"
+      ],
+      [
+        "L",
+        "AN"
+      ],
+      [
+        "M",
+        "ulti"
+      ],
+      [
+        "S",
+        "napshots"
+      ],
+      [
+        "S",
+        "CSI"
+      ],
+      [
+        "T",
+        "h"
+      ],
+      [
+        "U",
+        "DP"
+      ],
+      [
+        "V",
+        "LAN"
+      ],
+      [
+        "_",
+        "training"
+      ],
+      [
+        "_",
+        "text"
+      ],
+      [
+        "b",
+        "o"
+      ],
+      [
+        "b",
+        "as"
+      ],
+      [
+        "b",
+        "andwidth"
+      ],
+      [
+        "c",
+        "r"
+      ],
+      [
+        "c",
+        "u"
+      ],
+      [
+        "c",
+        "ent"
+      ],
+      [
+        "c",
+        "ed"
+      ],
+      [
+        "e",
+        "b"
+      ],
+      [
+        "e",
+        "v"
+      ],
+      [
+        "e",
+        "ed"
+      ],
+      [
+        "f",
+        "ail"
+      ],
+      [
+        "f",
+        "requ"
+      ],
+      [
+        "g",
+        "an"
+      ],
+      [
+        "g",
+        "en"
+      ],
+      [
+        "i",
+        "SCSI"
+      ],
+      [
+        "k",
+        "en"
+      ],
+      [
+        "k",
+        "point"
+      ],
+      [
+        "m",
+        "or"
+      ],
+      [
+        "m",
+        "is"
+      ],
+      [
+        "m",
+        "ig"
+      ],
+      [
+        "n",
+        "el"
+      ],
+      [
+        "n",
+        "time"
+      ],
+      [
+        "n",
+        "am"
+      ],
+      [
+        "o",
+        "y"
+      ],
+      [
+        "o",
+        "ver"
+      ],
+      [
+        "p",
+        "acket"
+      ],
+      [
+        "r",
+        "al"
+      ],
+      [
+        "s",
+        "or"
+      ],
+      [
+        "s",
+        "ist"
+      ],
+      [
+        "u",
+        "al"
+      ],
+      [
+        "v",
+        "al"
+      ],
+      [
+        "w",
+        "eb"
+      ],
+      [
+        "w",
+        "ntime"
+      ],
+      [
+        "ti",
+        "cal"
+      ],
+      [
+        "in",
+        "clu"
+      ],
+      [
+        "in",
+        "sp"
+      ],
+      [
+        "an",
+        "nel"
+      ],
+      [
+        "en",
+        "ables"
+      ],
+      [
+        "re",
+        "plication"
+      ],
+      [
+        "al",
+        "s"
+      ],
+      [
+        "al",
+        "th"
+      ],
+      [
+        "ec",
+        "tion"
+      ],
+      [
+        "ec",
+        "kpoint"
+      ],
+      [
+        "vi",
+        "sor"
+      ],
+      [
+        "pro",
+        "ced"
+      ],
+      [
+        "de",
+        "pl"
+      ],
+      [
+        "de",
+        "li"
+      ],
+      [
+        "de",
+        "vice"
+      ],
+      [
+        "ra",
+        "ph"
+      ],
+      [
+        "con",
+        "tinu"
+      ],
+      [
+        "lo",
+        "ss"
+      ],
+      [
+        "ser",
+        "s"
+      ],
+      [
+        "is",
+        "ol"
+      ],
+      [
+        "ar",
+        "y"
+      ],
+      [
+        "com",
+        "pute"
+      ],
+      [
+        "me",
+        "mor"
+      ],
+      [
+        "plication",
+        "s"
+      ],
+      [
+        "ch",
+        "eckpoint"
+      ],
+      [
+        "wit",
+        "h"
+      ],
+      [
+        "wit",
+        "hin"
+      ],
+      [
+        "as",
+        "ks"
+      ],
+      [
+        "virtual",
+        "ization"
+      ],
+      [
+        "he",
+        "alth"
+      ],
+      [
+        "cal",
+        "led"
+      ],
+      [
+        "des",
+        "ign"
+      ],
+      [
+        "man",
+        "ages"
+      ],
+      [
+        "man",
+        "ual"
+      ],
+      [
+        "oper",
+        "ating"
+      ],
+      [
+        "ern",
+        "al"
+      ],
+      [
+        "ization",
+        "s"
+      ],
+      [
+        "ical",
+        "ly"
+      ],
+      [
+        "ext",
+        "ernal"
+      ],
+      [
+        "enter",
+        "prise"
+      ],
+      [
+        "training",
+        "2"
+      ],
+      [
+        "training",
+        "_text"
+      ],
+      [
+        "sp",
+        "eed"
+      ],
+      [
+        "anc",
+        "y"
+      ],
+      [
+        "through",
+        "put"
+      ],
+      [
+        "auth",
+        "or"
+      ],
+      [
+        "redu",
+        "ces"
+      ],
+      [
+        "mode",
+        "ls"
+      ],
+      [
+        "lear",
+        "n"
+      ],
+      [
+        "lear",
+        "ning"
+      ],
+      [
+        "do",
+        "wntime"
+      ],
+      [
+        "gro",
+        "up"
+      ],
+      [
+        "redund",
+        "ancy"
+      ],
+      [
+        "contro",
+        "ls"
+      ],
+      [
+        "simplif",
+        "ies"
+      ],
+      [
+        "af",
+        "ter"
+      ],
+      [
+        "rup",
+        "tions"
+      ],
+      [
+        "scal",
+        "ability"
+      ],
+      [
+        "inter",
+        "ruptions"
+      ],
+      [
+        "authenti",
+        "cation"
+      ],
+      [
+        "Ap",
+        "plications"
+      ],
+      [
+        "fac",
+        "tor"
+      ],
+      [
+        "stor",
+        "e"
+      ],
+      [
+        "hyper",
+        "visor"
+      ],
+      [
+        "protoco",
+        "ls"
+      ],
+      [
+        "Av",
+        "ailability"
+      ],
+      [
+        "Ch",
+        "annel"
+      ],
+      [
+        "Distribut",
+        "ed"
+      ],
+      [
+        "bas",
+        "ed"
+      ],
+      [
+        "gan",
+        "izations"
+      ],
+      [
+        "gen",
+        "er"
+      ],
+      [
+        "mig",
+        "r"
+      ],
+      [
+        "ral",
+        "ized"
+      ],
+      [
+        "sist",
+        "ent"
+      ],
+      [
+        "proced",
+        "ures"
+      ],
+      [
+        "depl",
+        "oy"
+      ],
+      [
+        "memor",
+        "y"
+      ],
+      [
+        "1",
+        "0"
+      ],
+      [
+        "C",
+        "enter"
+      ],
+      [
+        "E",
+        "n"
+      ],
+      [
+        "F",
+        "S"
+      ],
+      [
+        "F",
+        "und"
+      ],
+      [
+        "M",
+        "on"
+      ],
+      [
+        "N",
+        "FS"
+      ],
+      [
+        "R",
+        "ed"
+      ],
+      [
+        "W",
+        "ireless"
+      ],
+      [
+        "a",
+        "ment"
+      ],
+      [
+        "a",
+        "me"
+      ],
+      [
+        "a",
+        "tive"
+      ],
+      [
+        "b",
+        "y"
+      ],
+      [
+        "c",
+        "t"
+      ],
+      [
+        "c",
+        "cess"
+      ],
+      [
+        "c",
+        "id"
+      ],
+      [
+        "c",
+        "loud"
+      ],
+      [
+        "c",
+        "ord"
+      ],
+      [
+        "d",
+        "ing"
+      ],
+      [
+        "d",
+        "ur"
+      ],
+      [
+        "d",
+        "istribut"
+      ],
+      [
+        "f",
+        "irewal"
+      ],
+      [
+        "g",
+        "u"
+      ],
+      [
+        "g",
+        "ment"
+      ],
+      [
+        "g",
+        "ate"
+      ],
+      [
+        "i",
+        "de"
+      ],
+      [
+        "i",
+        "dat"
+      ],
+      [
+        "i",
+        "ency"
+      ],
+      [
+        "k",
+        "to"
+      ],
+      [
+        "l",
+        "ar"
+      ],
+      [
+        "l",
+        "as"
+      ],
+      [
+        "m",
+        "b"
+      ],
+      [
+        "m",
+        "et"
+      ],
+      [
+        "m",
+        "ech"
+      ],
+      [
+        "n",
+        "u"
+      ],
+      [
+        "p",
+        "en"
+      ],
+      [
+        "r",
+        "un"
+      ],
+      [
+        "r",
+        "ics"
+      ],
+      [
+        "s",
+        "ing"
+      ],
+      [
+        "s",
+        "witch"
+      ],
+      [
+        "s",
+        "ion"
+      ],
+      [
+        "t",
+        "en"
+      ],
+      [
+        "t",
+        "asks"
+      ],
+      [
+        "v",
+        "Mo"
+      ],
+      [
+        "w",
+        "h"
+      ],
+      [
+        "w",
+        "th"
+      ],
+      [
+        "w",
+        "ard"
+      ],
+      [
+        "w",
+        "ireless"
+      ],
+      [
+        "y",
+        "tes"
+      ],
+      [
+        "or",
+        "ganizations"
+      ],
+      [
+        "on",
+        "d"
+      ],
+      [
+        "er",
+        "ent"
+      ],
+      [
+        "in",
+        "cre"
+      ],
+      [
+        "an",
+        "is"
+      ],
+      [
+        "re",
+        "mo"
+      ],
+      [
+        "re",
+        "gular"
+      ],
+      [
+        "re",
+        "cord"
+      ],
+      [
+        "ic",
+        "ate"
+      ],
+      [
+        "ic",
+        "ant"
+      ],
+      [
+        "ac",
+        "cid"
+      ],
+      [
+        "ent",
+        "al"
+      ],
+      [
+        "ent",
+        "ly"
+      ],
+      [
+        "pro",
+        "cess"
+      ],
+      [
+        "de",
+        "le"
+      ],
+      [
+        "de",
+        "pen"
+      ],
+      [
+        "th",
+        "an"
+      ],
+      [
+        "res",
+        "t"
+      ],
+      [
+        "res",
+        "il"
+      ],
+      [
+        "for",
+        "ward"
+      ],
+      [
+        "co",
+        "st"
+      ],
+      [
+        "ab",
+        "ytes"
+      ],
+      [
+        "con",
+        "ver"
+      ],
+      [
+        "to",
+        "ma"
+      ],
+      [
+        "per",
+        "sistent"
+      ],
+      [
+        "lo",
+        "cal"
+      ],
+      [
+        "lo",
+        "cation"
+      ],
+      [
+        "un",
+        "author"
+      ],
+      [
+        "ad",
+        "ministr"
+      ],
+      [
+        "im",
+        "in"
+      ],
+      [
+        "iz",
+        "e"
+      ],
+      [
+        "ff",
+        "ecti"
+      ],
+      [
+        "ff",
+        "erent"
+      ],
+      [
+        "mo",
+        "dern"
+      ],
+      [
+        "des",
+        "kto"
+      ],
+      [
+        "our",
+        "ce"
+      ],
+      [
+        "und",
+        "ant"
+      ],
+      [
+        "iti",
+        "cal"
+      ],
+      [
+        "rou",
+        "ting"
+      ],
+      [
+        "au",
+        "toma"
+      ],
+      [
+        "clu",
+        "ster"
+      ],
+      [
+        "log",
+        "ical"
+      ],
+      [
+        "manage",
+        "d"
+      ],
+      [
+        "environ",
+        "ment"
+      ],
+      [
+        "IP",
+        "v"
+      ],
+      [
+        "el",
+        "imin"
+      ],
+      [
+        "if",
+        "icant"
+      ],
+      [
+        "se",
+        "gment"
+      ],
+      [
+        "trans",
+        "fer"
+      ],
+      [
+        "vS",
+        "witches"
+      ],
+      [
+        "vS",
+        "AN"
+      ],
+      [
+        "reli",
+        "ability"
+      ],
+      [
+        "Mo",
+        "dern"
+      ],
+      [
+        "cre",
+        "ates"
+      ],
+      [
+        "do",
+        "cu"
+      ],
+      [
+        "gro",
+        "wth"
+      ],
+      [
+        "tes",
+        "ting"
+      ],
+      [
+        "redund",
+        "ant"
+      ],
+      [
+        "configuration",
+        "s"
+      ],
+      [
+        "simplif",
+        "y"
+      ],
+      [
+        "Lo",
+        "ad"
+      ],
+      [
+        "di",
+        "fferent"
+      ],
+      [
+        "rout",
+        "es"
+      ],
+      [
+        "share",
+        "d"
+      ],
+      [
+        "Fib",
+        "re"
+      ],
+      [
+        "op",
+        "tim"
+      ],
+      [
+        "sec",
+        "ure"
+      ],
+      [
+        "sign",
+        "ificant"
+      ],
+      [
+        "repres",
+        "ent"
+      ],
+      [
+        "acti",
+        "ces"
+      ],
+      [
+        "def",
+        "ine"
+      ],
+      [
+        "restor",
+        "e"
+      ],
+      [
+        "consu",
+        "me"
+      ],
+      [
+        "minim",
+        "al"
+      ],
+      [
+        "contain",
+        "s"
+      ],
+      [
+        "balanc",
+        "ers"
+      ],
+      [
+        "predic",
+        "t"
+      ],
+      [
+        "identif",
+        "ies"
+      ],
+      [
+        "VLAN",
+        "s"
+      ],
+      [
+        "cr",
+        "itical"
+      ],
+      [
+        "cent",
+        "ralized"
+      ],
+      [
+        "frequ",
+        "ently"
+      ],
+      [
+        "mis",
+        "sion"
+      ],
+      [
+        "val",
+        "idat"
+      ],
+      [
+        "tical",
+        "ly"
+      ],
+      [
+        "inclu",
+        "de"
+      ],
+      [
+        "insp",
+        "ect"
+      ],
+      [
+        "deli",
+        "very"
+      ],
+      [
+        "continu",
+        "ity"
+      ],
+      [
+        "design",
+        "ed"
+      ],
+      [
+        "group",
+        "s"
+      ],
+      [
+        "migr",
+        "ated"
+      ],
+      [
+        "Fund",
+        "ament"
+      ],
+      [
+        "Mon",
+        "itor"
+      ],
+      [
+        "Red",
+        "undant"
+      ],
+      [
+        "dur",
+        "ing"
+      ],
+      [
+        "firewal",
+        "l"
+      ],
+      [
+        "gate",
+        "w"
+      ],
+      [
+        "las",
+        "h"
+      ],
+      [
+        "met",
+        "rics"
+      ],
+      [
+        "mech",
+        "anis"
+      ],
+      [
+        "sing",
+        "le"
+      ],
+      [
+        "vMo",
+        "tion"
+      ],
+      [
+        "incre",
+        "as"
+      ],
+      [
+        "remo",
+        "te"
+      ],
+      [
+        "accid",
+        "ental"
+      ],
+      [
+        "dele",
+        "tion"
+      ],
+      [
+        "depen",
+        "d"
+      ],
+      [
+        "forward",
+        "s"
+      ],
+      [
+        "location",
+        "s"
+      ],
+      [
+        "unauthor",
+        "ized"
+      ],
+      [
+        "administr",
+        "ation"
+      ],
+      [
+        "ffecti",
+        "ve"
+      ],
+      [
+        "deskto",
+        "p"
+      ],
+      [
+        "automa",
+        "tically"
+      ],
+      [
+        "segment",
+        "ation"
+      ],
+      [
+        "optim",
+        "ization"
+      ],
+      [
+        "validat",
+        "es"
+      ],
+      [
+        "Fundament",
+        "als"
+      ],
+      [
+        "mechanis",
+        "ms"
+      ],
+      [
+        "2",
+        "5"
+      ],
+      [
+        "A",
+        "C"
+      ],
+      [
+        "A",
+        "S"
+      ],
+      [
+        "A",
+        "r"
+      ],
+      [
+        "A",
+        "u"
+      ],
+      [
+        "D",
+        "R"
+      ],
+      [
+        "D",
+        "is"
+      ],
+      [
+        "E",
+        "mb"
+      ],
+      [
+        "E",
+        "ffective"
+      ],
+      [
+        "F",
+        "i"
+      ],
+      [
+        "F",
+        "ile"
+      ],
+      [
+        "G",
+        "raph"
+      ],
+      [
+        "H",
+        "A"
+      ],
+      [
+        "I",
+        "O"
+      ],
+      [
+        "I",
+        "d"
+      ],
+      [
+        "L",
+        "e"
+      ],
+      [
+        "L",
+        "an"
+      ],
+      [
+        "L",
+        "atency"
+      ],
+      [
+        "M",
+        "B"
+      ],
+      [
+        "M",
+        "achin"
+      ],
+      [
+        "M",
+        "AC"
+      ],
+      [
+        "N",
+        "AS"
+      ],
+      [
+        "O",
+        "SI"
+      ],
+      [
+        "P",
+        "S"
+      ],
+      [
+        "P",
+        "r"
+      ],
+      [
+        "P",
+        "er"
+      ],
+      [
+        "P",
+        "at"
+      ],
+      [
+        "P",
+        "ort"
+      ],
+      [
+        "P",
+        "acket"
+      ],
+      [
+        "R",
+        "es"
+      ],
+      [
+        "S",
+        "ch"
+      ],
+      [
+        "S",
+        "AN"
+      ],
+      [
+        "S",
+        "MB"
+      ],
+      [
+        "T",
+        "o"
+      ],
+      [
+        "T",
+        "ra"
+      ],
+      [
+        "T",
+        "rans"
+      ],
+      [
+        "U",
+        "sers"
+      ],
+      [
+        "W",
+        "i"
+      ],
+      [
+        "b",
+        "ro"
+      ],
+      [
+        "b",
+        "lo"
+      ],
+      [
+        "b",
+        "ile"
+      ],
+      [
+        "b",
+        "est"
+      ],
+      [
+        "c",
+        "ar"
+      ],
+      [
+        "c",
+        "ate"
+      ],
+      [
+        "c",
+        "ryp"
+      ],
+      [
+        "d",
+        "r"
+      ],
+      [
+        "d",
+        "u"
+      ],
+      [
+        "d",
+        "ire"
+      ],
+      [
+        "e",
+        "le"
+      ],
+      [
+        "e",
+        "ffic"
+      ],
+      [
+        "e",
+        "qu"
+      ],
+      [
+        "e",
+        "ated"
+      ],
+      [
+        "f",
+        "u"
+      ],
+      [
+        "f",
+        "ic"
+      ],
+      [
+        "f",
+        "il"
+      ],
+      [
+        "f",
+        "le"
+      ],
+      [
+        "f",
+        "ile"
+      ],
+      [
+        "f",
+        "lash"
+      ],
+      [
+        "g",
+        "g"
+      ],
+      [
+        "g",
+        "re"
+      ],
+      [
+        "g",
+        "raph"
+      ],
+      [
+        "h",
+        "er"
+      ],
+      [
+        "i",
+        "p"
+      ],
+      [
+        "i",
+        "al"
+      ],
+      [
+        "i",
+        "ves"
+      ],
+      [
+        "i",
+        "ence"
+      ],
+      [
+        "l",
+        "er"
+      ],
+      [
+        "l",
+        "en"
+      ],
+      [
+        "l",
+        "ic"
+      ],
+      [
+        "l",
+        "ig"
+      ],
+      [
+        "l",
+        "im"
+      ],
+      [
+        "l",
+        "ine"
+      ],
+      [
+        "m",
+        "p"
+      ],
+      [
+        "m",
+        "es"
+      ],
+      [
+        "m",
+        "er"
+      ],
+      [
+        "m",
+        "ation"
+      ],
+      [
+        "m",
+        "ware"
+      ],
+      [
+        "n",
+        "er"
+      ],
+      [
+        "n",
+        "ext"
+      ],
+      [
+        "n",
+        "ative"
+      ],
+      [
+        "o",
+        "u"
+      ],
+      [
+        "o",
+        "th"
+      ],
+      [
+        "o",
+        "ls"
+      ],
+      [
+        "o",
+        "id"
+      ],
+      [
+        "o",
+        "graph"
+      ],
+      [
+        "p",
+        "re"
+      ],
+      [
+        "p",
+        "ar"
+      ],
+      [
+        "p",
+        "ress"
+      ],
+      [
+        "p",
+        "eated"
+      ],
+      [
+        "r",
+        "ies"
+      ],
+      [
+        "s",
+        "ess"
+      ],
+      [
+        "s",
+        "ame"
+      ],
+      [
+        "t",
+        "t"
+      ],
+      [
+        "t",
+        "y"
+      ],
+      [
+        "t",
+        "ern"
+      ],
+      [
+        "t",
+        "ain"
+      ],
+      [
+        "t",
+        "yp"
+      ],
+      [
+        "v",
+        "ect"
+      ],
+      [
+        "v",
+        "ul"
+      ],
+      [
+        "v",
+        "anc"
+      ],
+      [
+        "v",
+        "Center"
+      ],
+      [
+        "v",
+        "mware"
+      ],
+      [
+        "w",
+        "er"
+      ],
+      [
+        "w",
+        "ord"
+      ],
+      [
+        "w",
+        "sers"
+      ],
+      [
+        "w",
+        "ide"
+      ],
+      [
+        "x",
+        "ib"
+      ],
+      [
+        "y",
+        "nam"
+      ],
+      [
+        "es",
+        "e"
+      ],
+      [
+        "on",
+        "e"
+      ],
+      [
+        "ti",
+        "c"
+      ],
+      [
+        "ti",
+        "es"
+      ],
+      [
+        "ti",
+        "ers"
+      ],
+      [
+        "ti",
+        "fic"
+      ],
+      [
+        "er",
+        "e"
+      ],
+      [
+        "er",
+        "stand"
+      ],
+      [
+        "in",
+        "k"
+      ],
+      [
+        "in",
+        "ed"
+      ],
+      [
+        "an",
+        "ces"
+      ],
+      [
+        "an",
+        "ge"
+      ],
+      [
+        "en",
+        "su"
+      ],
+      [
+        "en",
+        "ance"
+      ],
+      [
+        "en",
+        "ting"
+      ],
+      [
+        "re",
+        "ad"
+      ],
+      [
+        "re",
+        "peated"
+      ],
+      [
+        "tion",
+        "al"
+      ],
+      [
+        "st",
+        "ure"
+      ],
+      [
+        "al",
+        "l"
+      ],
+      [
+        "at",
+        "ten"
+      ],
+      [
+        "it",
+        "s"
+      ],
+      [
+        "and",
+        "s"
+      ],
+      [
+        "ac",
+        "e"
+      ],
+      [
+        "ac",
+        "h"
+      ],
+      [
+        "ac",
+        "ce"
+      ],
+      [
+        "ec",
+        "ks"
+      ],
+      [
+        "ec",
+        "tions"
+      ],
+      [
+        "ag",
+        "gre"
+      ],
+      [
+        "vi",
+        "ties"
+      ],
+      [
+        "de",
+        "lay"
+      ],
+      [
+        "pl",
+        "ans"
+      ],
+      [
+        "th",
+        "ous"
+      ],
+      [
+        "res",
+        "pon"
+      ],
+      [
+        "ed",
+        "ul"
+      ],
+      [
+        "ed",
+        "ding"
+      ],
+      [
+        "il",
+        "ity"
+      ],
+      [
+        "co",
+        "ll"
+      ],
+      [
+        "ra",
+        "tive"
+      ],
+      [
+        "tu",
+        "res"
+      ],
+      [
+        "tu",
+        "red"
+      ],
+      [
+        "to",
+        "ken"
+      ],
+      [
+        "to",
+        "mation"
+      ],
+      [
+        "to",
+        "ols"
+      ],
+      [
+        "ce",
+        "ll"
+      ],
+      [
+        "per",
+        "mission"
+      ],
+      [
+        "form",
+        "ers"
+      ],
+      [
+        "su",
+        "ch"
+      ],
+      [
+        "su",
+        "ccess"
+      ],
+      [
+        "ess",
+        "enti"
+      ],
+      [
+        "storage",
+        "_training"
+      ],
+      [
+        "ad",
+        "min"
+      ],
+      [
+        "ad",
+        "ministrators"
+      ],
+      [
+        "ad",
+        "vanc"
+      ],
+      [
+        "le",
+        "ve"
+      ],
+      [
+        "le",
+        "av"
+      ],
+      [
+        "us",
+        "es"
+      ],
+      [
+        "com",
+        "pon"
+      ],
+      [
+        "tra",
+        "di"
+      ],
+      [
+        "tra",
+        "ined"
+      ],
+      [
+        "ch",
+        "ange"
+      ],
+      [
+        "wit",
+        "ho"
+      ],
+      [
+        "int",
+        "el"
+      ],
+      [
+        "ort",
+        "ages"
+      ],
+      [
+        "conn",
+        "ections"
+      ],
+      [
+        "ail",
+        "able"
+      ],
+      [
+        "mo",
+        "st"
+      ],
+      [
+        "mo",
+        "ves"
+      ],
+      [
+        "mo",
+        "bile"
+      ],
+      [
+        "up",
+        "time"
+      ],
+      [
+        "qu",
+        "ence"
+      ],
+      [
+        "und",
+        "erstand"
+      ],
+      [
+        "av",
+        "oid"
+      ],
+      [
+        "av",
+        "ailable"
+      ],
+      [
+        "commun",
+        "icate"
+      ],
+      [
+        "po",
+        "lic"
+      ],
+      [
+        "po",
+        "sture"
+      ],
+      [
+        "enti",
+        "ty"
+      ],
+      [
+        "enter",
+        "ing"
+      ],
+      [
+        "prot",
+        "ection"
+      ],
+      [
+        "ph",
+        "ere"
+      ],
+      [
+        "cont",
+        "ext"
+      ],
+      [
+        "Virtual",
+        "ization"
+      ],
+      [
+        "fra",
+        "mes"
+      ],
+      [
+        "ple",
+        "ment"
+      ],
+      [
+        "struc",
+        "tured"
+      ],
+      [
+        "host",
+        "ed"
+      ],
+      [
+        "CP",
+        "U"
+      ],
+      [
+        "rough",
+        "put"
+      ],
+      [
+        "sp",
+        "ace"
+      ],
+      [
+        "Dat",
+        "abas"
+      ],
+      [
+        "se",
+        "quence"
+      ],
+      [
+        "point",
+        "s"
+      ],
+      [
+        "sh",
+        "ortages"
+      ],
+      [
+        "trans",
+        "it"
+      ],
+      [
+        "trans",
+        "port"
+      ],
+      [
+        "encryp",
+        "ts"
+      ],
+      [
+        "In",
+        "fer"
+      ],
+      [
+        "am",
+        "s"
+      ],
+      [
+        "bal",
+        "ance"
+      ],
+      [
+        "ist",
+        "rative"
+      ],
+      [
+        "vS",
+        "phere"
+      ],
+      [
+        "maint",
+        "enance"
+      ],
+      [
+        "ge",
+        "ograph"
+      ],
+      [
+        "pr",
+        "actices"
+      ],
+      [
+        "contro",
+        "l"
+      ],
+      [
+        "require",
+        "ment"
+      ],
+      [
+        "require",
+        "ments"
+      ],
+      [
+        "technolog",
+        "y"
+      ],
+      [
+        "Com",
+        "mon"
+      ],
+      [
+        "Com",
+        "pute"
+      ],
+      [
+        "Lo",
+        "gg"
+      ],
+      [
+        "dis",
+        "ks"
+      ],
+      [
+        "dis",
+        "aster"
+      ],
+      [
+        "ex",
+        "cell"
+      ],
+      [
+        "ex",
+        "change"
+      ],
+      [
+        "scal",
+        "able"
+      ],
+      [
+        "allow",
+        "s"
+      ],
+      [
+        "rout",
+        "er"
+      ],
+      [
+        "tinu",
+        "ous"
+      ],
+      [
+        "improve",
+        "ment"
+      ],
+      [
+        "authenti",
+        "cate"
+      ],
+      [
+        "Fib",
+        "er"
+      ],
+      [
+        "Re",
+        "gular"
+      ],
+      [
+        "out",
+        "ages"
+      ],
+      [
+        "pat",
+        "ch"
+      ],
+      [
+        "pat",
+        "tern"
+      ],
+      [
+        "sec",
+        "ond"
+      ],
+      [
+        "te",
+        "ams"
+      ],
+      [
+        "tim",
+        "es"
+      ],
+      [
+        "repres",
+        "ents"
+      ],
+      [
+        "stand",
+        "ard"
+      ],
+      [
+        "acti",
+        "vities"
+      ],
+      [
+        "consu",
+        "mp"
+      ],
+      [
+        "minim",
+        "ize"
+      ],
+      [
+        "predic",
+        "tions"
+      ],
+      [
+        "identif",
+        "y"
+      ],
+      [
+        "Con",
+        "tain"
+      ],
+      [
+        "Con",
+        "tinuous"
+      ],
+      [
+        "Th",
+        "ese"
+      ],
+      [
+        "Th",
+        "roughput"
+      ],
+      [
+        "bo",
+        "und"
+      ],
+      [
+        "bo",
+        "tt"
+      ],
+      [
+        "ev",
+        "ent"
+      ],
+      [
+        "ev",
+        "ents"
+      ],
+      [
+        "fail",
+        "ure"
+      ],
+      [
+        "fail",
+        "ures"
+      ],
+      [
+        "ken",
+        "ization"
+      ],
+      [
+        "nam",
+        "es"
+      ],
+      [
+        "isol",
+        "ation"
+      ],
+      [
+        "gener",
+        "ates"
+      ],
+      [
+        "deploy",
+        "ed"
+      ],
+      [
+        "deploy",
+        "ment"
+      ],
+      [
+        "10",
+        "0Gb"
+      ],
+      [
+        "En",
+        "cryp"
+      ],
+      [
+        "ct",
+        "ly"
+      ],
+      [
+        "distribut",
+        "e"
+      ],
+      [
+        "gu",
+        "age"
+      ],
+      [
+        "lar",
+        "ge"
+      ],
+      [
+        "nu",
+        "mer"
+      ],
+      [
+        "wh",
+        "ile"
+      ],
+      [
+        "regular",
+        "ly"
+      ],
+      [
+        "process",
+        "ors"
+      ],
+      [
+        "resil",
+        "ience"
+      ],
+      [
+        "conver",
+        "ts"
+      ],
+      [
+        "IPv",
+        "4"
+      ],
+      [
+        "elimin",
+        "ates"
+      ],
+      [
+        "docu",
+        "ment"
+      ],
+      [
+        "Monitor",
+        "ing"
+      ],
+      [
+        "gatew",
+        "ay"
+      ],
+      [
+        "increas",
+        "es"
+      ],
+      [
+        "desktop",
+        "s"
+      ],
+      [
+        "25",
+        "Gb"
+      ],
+      [
+        "Ar",
+        "tific"
+      ],
+      [
+        "Au",
+        "tomation"
+      ],
+      [
+        "Dis",
+        "aster"
+      ],
+      [
+        "Emb",
+        "edding"
+      ],
+      [
+        "Graph",
+        "ics"
+      ],
+      [
+        "IO",
+        "PS"
+      ],
+      [
+        "Id",
+        "entity"
+      ],
+      [
+        "Le",
+        "af"
+      ],
+      [
+        "Lan",
+        "guage"
+      ],
+      [
+        "Machin",
+        "e"
+      ],
+      [
+        "Pat",
+        "ch"
+      ],
+      [
+        "Res",
+        "ource"
+      ],
+      [
+        "Sch",
+        "edul"
+      ],
+      [
+        "To",
+        "kenization"
+      ],
+      [
+        "Tra",
+        "ining"
+      ],
+      [
+        "Trans",
+        "formers"
+      ],
+      [
+        "bro",
+        "wsers"
+      ],
+      [
+        "blo",
+        "c"
+      ],
+      [
+        "car",
+        "ries"
+      ],
+      [
+        "dr",
+        "ives"
+      ],
+      [
+        "dire",
+        "ctly"
+      ],
+      [
+        "ele",
+        "ments"
+      ],
+      [
+        "effic",
+        "iency"
+      ],
+      [
+        "equ",
+        "ip"
+      ],
+      [
+        "fu",
+        "ture"
+      ],
+      [
+        "fle",
+        "xib"
+      ],
+      [
+        "ler",
+        "ate"
+      ],
+      [
+        "len",
+        "ecks"
+      ],
+      [
+        "lig",
+        "ence"
+      ],
+      [
+        "ner",
+        "abilities"
+      ],
+      [
+        "oth",
+        "er"
+      ],
+      [
+        "press",
+        "ion"
+      ],
+      [
+        "sess",
+        "ion"
+      ],
+      [
+        "vect",
+        "ors"
+      ],
+      [
+        "vul",
+        "nerabilities"
+      ],
+      [
+        "vmware",
+        "_training"
+      ],
+      [
+        "word",
+        "s"
+      ],
+      [
+        "read",
+        "able"
+      ],
+      [
+        "atten",
+        "tion"
+      ],
+      [
+        "acce",
+        "lerate"
+      ],
+      [
+        "aggre",
+        "g"
+      ],
+      [
+        "thous",
+        "ands"
+      ],
+      [
+        "respon",
+        "se"
+      ],
+      [
+        "permission",
+        "s"
+      ],
+      [
+        "essenti",
+        "al"
+      ],
+      [
+        "admin",
+        "istrative"
+      ],
+      [
+        "advanc",
+        "ed"
+      ],
+      [
+        "leve",
+        "l"
+      ],
+      [
+        "leav",
+        "ing"
+      ],
+      [
+        "compon",
+        "ent"
+      ],
+      [
+        "tradi",
+        "tional"
+      ],
+      [
+        "witho",
+        "ut"
+      ],
+      [
+        "intel",
+        "ligence"
+      ],
+      [
+        "polic",
+        "ies"
+      ],
+      [
+        "Databas",
+        "e"
+      ],
+      [
+        "Infer",
+        "ence"
+      ],
+      [
+        "geograph",
+        "ic"
+      ],
+      [
+        "Logg",
+        "ing"
+      ],
+      [
+        "excell",
+        "ence"
+      ],
+      [
+        "pattern",
+        "s"
+      ],
+      [
+        "consump",
+        "tion"
+      ],
+      [
+        "Contain",
+        "er"
+      ],
+      [
+        "bott",
+        "lenecks"
+      ],
+      [
+        "numer",
+        "ic"
+      ],
+      [
+        "Artific",
+        "ial"
+      ],
+      [
+        "Embedding",
+        "s"
+      ],
+      [
+        "Schedul",
+        "er"
+      ],
+      [
+        "equip",
+        "ment"
+      ],
+      [
+        "flexib",
+        "ility"
+      ],
+      [
+        "1",
+        "6"
+      ],
+      [
+        "1",
+        "9"
+      ],
+      [
+        "1",
+        "Gb"
+      ],
+      [
+        "1",
+        "0Gb"
+      ],
+      [
+        "4",
+        "0Gb"
+      ],
+      [
+        "A",
+        "3"
+      ],
+      [
+        "A",
+        "ll"
+      ],
+      [
+        "A",
+        "ccess"
+      ],
+      [
+        "B",
+        "G"
+      ],
+      [
+        "B",
+        "est"
+      ],
+      [
+        "B",
+        "andwidth"
+      ],
+      [
+        "C",
+        "I"
+      ],
+      [
+        "C",
+        "s"
+      ],
+      [
+        "C",
+        "ent"
+      ],
+      [
+        "C",
+        "ap"
+      ],
+      [
+        "C",
+        "lu"
+      ],
+      [
+        "D",
+        "o"
+      ],
+      [
+        "D",
+        "ed"
+      ],
+      [
+        "D",
+        "om"
+      ],
+      [
+        "D",
+        "ynam"
+      ],
+      [
+        "E",
+        "a"
+      ],
+      [
+        "F",
+        "ail"
+      ],
+      [
+        "F",
+        "lash"
+      ],
+      [
+        "I",
+        "m"
+      ],
+      [
+        "I",
+        "Cs"
+      ],
+      [
+        "J",
+        "it"
+      ],
+      [
+        "L",
+        "S"
+      ],
+      [
+        "L",
+        "ink"
+      ],
+      [
+        "M",
+        "P"
+      ],
+      [
+        "M",
+        "an"
+      ],
+      [
+        "N",
+        "s"
+      ],
+      [
+        "N",
+        "or"
+      ],
+      [
+        "N",
+        "ext"
+      ],
+      [
+        "N",
+        "ame"
+      ],
+      [
+        "N",
+        "ICs"
+      ],
+      [
+        "N",
+        "MP"
+      ],
+      [
+        "O",
+        "S"
+      ],
+      [
+        "O",
+        "r"
+      ],
+      [
+        "P",
+        "F"
+      ],
+      [
+        "P",
+        "A3"
+      ],
+      [
+        "P",
+        "Ns"
+      ],
+      [
+        "R",
+        "ou"
+      ],
+      [
+        "S",
+        "h"
+      ],
+      [
+        "S",
+        "p"
+      ],
+      [
+        "S",
+        "u"
+      ],
+      [
+        "S",
+        "er"
+      ],
+      [
+        "S",
+        "ec"
+      ],
+      [
+        "S",
+        "ystem"
+      ],
+      [
+        "S",
+        "cal"
+      ],
+      [
+        "S",
+        "witch"
+      ],
+      [
+        "S",
+        "ys"
+      ],
+      [
+        "S",
+        "witches"
+      ],
+      [
+        "S",
+        "SI"
+      ],
+      [
+        "S",
+        "NMP"
+      ],
+      [
+        "T",
+        "er"
+      ],
+      [
+        "T",
+        "LS"
+      ],
+      [
+        "U",
+        "n"
+      ],
+      [
+        "U",
+        "se"
+      ],
+      [
+        "V",
+        "PNs"
+      ],
+      [
+        "W",
+        "PA3"
+      ],
+      [
+        "a",
+        "ff"
+      ],
+      [
+        "a",
+        "ul"
+      ],
+      [
+        "a",
+        "mo"
+      ],
+      [
+        "a",
+        "ys"
+      ],
+      [
+        "a",
+        "mon"
+      ],
+      [
+        "a",
+        "tic"
+      ],
+      [
+        "b",
+        "n"
+      ],
+      [
+        "b",
+        "et"
+      ],
+      [
+        "b",
+        "le"
+      ],
+      [
+        "b",
+        "les"
+      ],
+      [
+        "c",
+        "or"
+      ],
+      [
+        "c",
+        "li"
+      ],
+      [
+        "c",
+        "ard"
+      ],
+      [
+        "c",
+        "ables"
+      ],
+      [
+        "d",
+        "ro"
+      ],
+      [
+        "d",
+        "ic"
+      ],
+      [
+        "d",
+        "et"
+      ],
+      [
+        "d",
+        "ist"
+      ],
+      [
+        "d",
+        "ically"
+      ],
+      [
+        "d",
+        "ynam"
+      ],
+      [
+        "e",
+        "g"
+      ],
+      [
+        "e",
+        "w"
+      ],
+      [
+        "e",
+        "at"
+      ],
+      [
+        "e",
+        "ly"
+      ],
+      [
+        "e",
+        "ffective"
+      ],
+      [
+        "e",
+        "ach"
+      ],
+      [
+        "f",
+        "o"
+      ],
+      [
+        "f",
+        "ul"
+      ],
+      [
+        "f",
+        "our"
+      ],
+      [
+        "f",
+        "irewalls"
+      ],
+      [
+        "f",
+        "aster"
+      ],
+      [
+        "f",
+        "eat"
+      ],
+      [
+        "g",
+        "er"
+      ],
+      [
+        "g",
+        "et"
+      ],
+      [
+        "g",
+        "th"
+      ],
+      [
+        "g",
+        "ed"
+      ],
+      [
+        "g",
+        "ra"
+      ],
+      [
+        "g",
+        "ig"
+      ],
+      [
+        "h",
+        "s"
+      ],
+      [
+        "h",
+        "as"
+      ],
+      [
+        "i",
+        "o"
+      ],
+      [
+        "i",
+        "ation"
+      ],
+      [
+        "i",
+        "ent"
+      ],
+      [
+        "i",
+        "red"
+      ],
+      [
+        "i",
+        "qu"
+      ],
+      [
+        "k",
+        "ly"
+      ],
+      [
+        "l",
+        "on"
+      ],
+      [
+        "l",
+        "ates"
+      ],
+      [
+        "l",
+        "ink"
+      ],
+      [
+        "m",
+        "u"
+      ],
+      [
+        "m",
+        "ess"
+      ],
+      [
+        "m",
+        "ain"
+      ],
+      [
+        "m",
+        "asks"
+      ],
+      [
+        "m",
+        "enting"
+      ],
+      [
+        "m",
+        "its"
+      ],
+      [
+        "n",
+        "on"
+      ],
+      [
+        "n",
+        "ec"
+      ],
+      [
+        "o",
+        "t"
+      ],
+      [
+        "o",
+        "ff"
+      ],
+      [
+        "o",
+        "lu"
+      ],
+      [
+        "o",
+        "ct"
+      ],
+      [
+        "p",
+        "p"
+      ],
+      [
+        "p",
+        "or"
+      ],
+      [
+        "p",
+        "et"
+      ],
+      [
+        "r",
+        "ation"
+      ],
+      [
+        "r",
+        "at"
+      ],
+      [
+        "r",
+        "ical"
+      ],
+      [
+        "s",
+        "et"
+      ],
+      [
+        "s",
+        "of"
+      ],
+      [
+        "s",
+        "ol"
+      ],
+      [
+        "s",
+        "cop"
+      ],
+      [
+        "s",
+        "napshots"
+      ],
+      [
+        "s",
+        "ide"
+      ],
+      [
+        "s",
+        "ource"
+      ],
+      [
+        "s",
+        "ou"
+      ],
+      [
+        "t",
+        "ation"
+      ],
+      [
+        "t",
+        "ware"
+      ],
+      [
+        "t",
+        "rou"
+      ],
+      [
+        "t",
+        "ating"
+      ],
+      [
+        "t",
+        "run"
+      ],
+      [
+        "t",
+        "ach"
+      ],
+      [
+        "u",
+        "plication"
+      ],
+      [
+        "u",
+        "red"
+      ],
+      [
+        "v",
+        "en"
+      ],
+      [
+        "v",
+        "ar"
+      ],
+      [
+        "v",
+        "ents"
+      ],
+      [
+        "v",
+        "olu"
+      ],
+      [
+        "w",
+        "led"
+      ],
+      [
+        "w",
+        "est"
+      ],
+      [
+        "on",
+        "line"
+      ],
+      [
+        "er",
+        "min"
+      ],
+      [
+        "in",
+        "es"
+      ],
+      [
+        "in",
+        "st"
+      ],
+      [
+        "in",
+        "put"
+      ],
+      [
+        "in",
+        "line"
+      ],
+      [
+        "in",
+        "bound"
+      ],
+      [
+        "in",
+        "dic"
+      ],
+      [
+        "in",
+        "side"
+      ],
+      [
+        "an",
+        "other"
+      ],
+      [
+        "en",
+        "able"
+      ],
+      [
+        "en",
+        "gth"
+      ],
+      [
+        "re",
+        "at"
+      ],
+      [
+        "re",
+        "ma"
+      ],
+      [
+        "re",
+        "am"
+      ],
+      [
+        "re",
+        "main"
+      ],
+      [
+        "st",
+        "at"
+      ],
+      [
+        "st",
+        "ate"
+      ],
+      [
+        "st",
+        "ream"
+      ],
+      [
+        "al",
+        "ly"
+      ],
+      [
+        "al",
+        "led"
+      ],
+      [
+        "ro",
+        "le"
+      ],
+      [
+        "ro",
+        "tating"
+      ],
+      [
+        "ic",
+        "kly"
+      ],
+      [
+        "at",
+        "s"
+      ],
+      [
+        "at",
+        "tach"
+      ],
+      [
+        "et",
+        "s"
+      ],
+      [
+        "it",
+        "ec"
+      ],
+      [
+        "it",
+        "ed"
+      ],
+      [
+        "it",
+        "ative"
+      ],
+      [
+        "and",
+        "ard"
+      ],
+      [
+        "ac",
+        "tual"
+      ],
+      [
+        "ent",
+        "ation"
+      ],
+      [
+        "vi",
+        "ew"
+      ],
+      [
+        "pro",
+        "ble"
+      ],
+      [
+        "de",
+        "l"
+      ],
+      [
+        "de",
+        "du"
+      ],
+      [
+        "pl",
+        "y"
+      ],
+      [
+        "pl",
+        "ies"
+      ],
+      [
+        "pl",
+        "icate"
+      ],
+      [
+        "th",
+        "reat"
+      ],
+      [
+        "res",
+        "ul"
+      ],
+      [
+        "co",
+        "ex"
+      ],
+      [
+        "ra",
+        "di"
+      ],
+      [
+        "con",
+        "sistent"
+      ],
+      [
+        "to",
+        "get"
+      ],
+      [
+        "per",
+        "io"
+      ],
+      [
+        "is",
+        "su"
+      ],
+      [
+        "form",
+        "ats"
+      ],
+      [
+        "are",
+        "d"
+      ],
+      [
+        "ar",
+        "ing"
+      ],
+      [
+        "ar",
+        "ch"
+      ],
+      [
+        "ar",
+        "ts"
+      ],
+      [
+        "su",
+        "ffic"
+      ],
+      [
+        "ver",
+        "able"
+      ],
+      [
+        "un",
+        "t"
+      ],
+      [
+        "un",
+        "iqu"
+      ],
+      [
+        "ess",
+        "ary"
+      ],
+      [
+        "com",
+        "put"
+      ],
+      [
+        "com",
+        "pression"
+      ],
+      [
+        "im",
+        "port"
+      ],
+      [
+        "im",
+        "ary"
+      ],
+      [
+        "im",
+        "plement"
+      ],
+      [
+        "ect",
+        "ed"
+      ],
+      [
+        "ect",
+        "rical"
+      ],
+      [
+        "red",
+        "uc"
+      ],
+      [
+        "data",
+        "store"
+      ],
+      [
+        "str",
+        "ength"
+      ],
+      [
+        "provide",
+        "d"
+      ],
+      [
+        "em",
+        "enting"
+      ],
+      [
+        "as",
+        "sign"
+      ],
+      [
+        "ul",
+        "d"
+      ],
+      [
+        "int",
+        "eg"
+      ],
+      [
+        "he",
+        "ad"
+      ],
+      [
+        "conn",
+        "ection"
+      ],
+      [
+        "tin",
+        "ation"
+      ],
+      [
+        "St",
+        "atic"
+      ],
+      [
+        "St",
+        "andard"
+      ],
+      [
+        "ho",
+        "ot"
+      ],
+      [
+        "of",
+        "ten"
+      ],
+      [
+        "up",
+        "gra"
+      ],
+      [
+        "des",
+        "cr"
+      ],
+      [
+        "des",
+        "tination"
+      ],
+      [
+        "man",
+        "y"
+      ],
+      [
+        "qu",
+        "ickly"
+      ],
+      [
+        "sup",
+        "plies"
+      ],
+      [
+        "und",
+        "ation"
+      ],
+      [
+        "id",
+        "ating"
+      ],
+      [
+        "ting",
+        "s"
+      ],
+      [
+        "po",
+        "ol"
+      ],
+      [
+        "po",
+        "wer"
+      ],
+      [
+        "ack",
+        "no"
+      ],
+      [
+        "dress",
+        "ing"
+      ],
+      [
+        "ib",
+        "es"
+      ],
+      [
+        "li",
+        "ve"
+      ],
+      [
+        "li",
+        "ability"
+      ],
+      [
+        "address",
+        "ing"
+      ],
+      [
+        "cap",
+        "tures"
+      ],
+      [
+        "requ",
+        "est"
+      ],
+      [
+        "requ",
+        "ired"
+      ],
+      [
+        "host",
+        "names"
+      ],
+      [
+        "log",
+        "ically"
+      ],
+      [
+        "sp",
+        "ine"
+      ],
+      [
+        "reco",
+        "verable"
+      ],
+      [
+        "el",
+        "ectrical"
+      ],
+      [
+        "lay",
+        "ers"
+      ],
+      [
+        "multi",
+        "factor"
+      ],
+      [
+        "se",
+        "par"
+      ],
+      [
+        "se",
+        "ven"
+      ],
+      [
+        "ter",
+        "m"
+      ],
+      [
+        "ter",
+        "prise"
+      ],
+      [
+        "ter",
+        "abytes"
+      ],
+      [
+        "no",
+        "tation"
+      ],
+      [
+        "sh",
+        "aring"
+      ],
+      [
+        "trans",
+        "lates"
+      ],
+      [
+        "trans",
+        "mits"
+      ],
+      [
+        "encryp",
+        "ting"
+      ],
+      [
+        "am",
+        "ple"
+      ],
+      [
+        "bal",
+        "ances"
+      ],
+      [
+        "config",
+        "ured"
+      ],
+      [
+        "impl",
+        "ementing"
+      ],
+      [
+        "connect",
+        "ed"
+      ],
+      [
+        "Mo",
+        "del"
+      ],
+      [
+        "cre",
+        "ate"
+      ],
+      [
+        "ge",
+        "ments"
+      ],
+      [
+        "pres",
+        "ents"
+      ],
+      [
+        "pres",
+        "entation"
+      ],
+      [
+        "tes",
+        "t"
+      ],
+      [
+        "low",
+        "er"
+      ],
+      [
+        "contro",
+        "ll"
+      ],
+      [
+        "Ad",
+        "dressing"
+      ],
+      [
+        "Com",
+        "pon"
+      ],
+      [
+        "Com",
+        "pression"
+      ],
+      [
+        "Lo",
+        "wer"
+      ],
+      [
+        "dis",
+        "k"
+      ],
+      [
+        "dis",
+        "rup"
+      ],
+      [
+        "ex",
+        "ample"
+      ],
+      [
+        "rup",
+        "tion"
+      ],
+      [
+        "sho",
+        "uld"
+      ],
+      [
+        "allow",
+        "ed"
+      ],
+      [
+        "rout",
+        "ers"
+      ],
+      [
+        "inter",
+        "connects"
+      ],
+      [
+        "inter",
+        "fac"
+      ],
+      [
+        "util",
+        "ize"
+      ],
+      [
+        "Ap",
+        "ply"
+      ],
+      [
+        "Re",
+        "plication"
+      ],
+      [
+        "Re",
+        "view"
+      ],
+      [
+        "Re",
+        "liability"
+      ],
+      [
+        "backup",
+        "s"
+      ],
+      [
+        "op",
+        "tical"
+      ],
+      [
+        "op",
+        "tic"
+      ],
+      [
+        "ous",
+        "ly"
+      ],
+      [
+        "out",
+        "put"
+      ],
+      [
+        "out",
+        "bound"
+      ],
+      [
+        "pat",
+        "hs"
+      ],
+      [
+        "sign",
+        "als"
+      ],
+      [
+        "stor",
+        "es"
+      ],
+      [
+        "stand",
+        "s"
+      ],
+      [
+        "def",
+        "aul"
+      ],
+      [
+        "def",
+        "ines"
+      ],
+      [
+        "restor",
+        "ation"
+      ],
+      [
+        "restor",
+        "ed"
+      ],
+      [
+        "balanc",
+        "er"
+      ],
+      [
+        "balanc",
+        "ing"
+      ],
+      [
+        "hyper",
+        "conver"
+      ],
+      [
+        "protoco",
+        "l"
+      ],
+      [
+        "Multi",
+        "ple"
+      ],
+      [
+        "cu",
+        "ment"
+      ],
+      [
+        "cent",
+        "ers"
+      ],
+      [
+        "frequ",
+        "ency"
+      ],
+      [
+        "mis",
+        "es"
+      ],
+      [
+        "over",
+        "all"
+      ],
+      [
+        "over",
+        "head"
+      ],
+      [
+        "packet",
+        "s"
+      ],
+      [
+        "val",
+        "idating"
+      ],
+      [
+        "inclu",
+        "ding"
+      ],
+      [
+        "insp",
+        "ects"
+      ],
+      [
+        "deli",
+        "ver"
+      ],
+      [
+        "continu",
+        "ously"
+      ],
+      [
+        "isol",
+        "ate"
+      ],
+      [
+        "isol",
+        "ated"
+      ],
+      [
+        "design",
+        "s"
+      ],
+      [
+        "manual",
+        "ly"
+      ],
+      [
+        "speed",
+        "s"
+      ],
+      [
+        "author",
+        "itative"
+      ],
+      [
+        "group",
+        "ing"
+      ],
+      [
+        "gener",
+        "ation"
+      ],
+      [
+        "gener",
+        "ally"
+      ],
+      [
+        "migr",
+        "ation"
+      ],
+      [
+        "En",
+        "terprise"
+      ],
+      [
+        "distribut",
+        "es"
+      ],
+      [
+        "gu",
+        "est"
+      ],
+      [
+        "lar",
+        "ger"
+      ],
+      [
+        "mb",
+        "er"
+      ],
+      [
+        "nu",
+        "mber"
+      ],
+      [
+        "run",
+        "s"
+      ],
+      [
+        "wh",
+        "en"
+      ],
+      [
+        "ond",
+        "ary"
+      ],
+      [
+        "record",
+        "s"
+      ],
+      [
+        "process",
+        "es"
+      ],
+      [
+        "rest",
+        "arts"
+      ],
+      [
+        "resil",
+        "iency"
+      ],
+      [
+        "cost",
+        "s"
+      ],
+      [
+        "IPv",
+        "6"
+      ],
+      [
+        "elimin",
+        "ate"
+      ],
+      [
+        "transfer",
+        "red"
+      ],
+      [
+        "docu",
+        "menting"
+      ],
+      [
+        "significant",
+        "ly"
+      ],
+      [
+        "represent",
+        "ation"
+      ],
+      [
+        "predict",
+        "able"
+      ],
+      [
+        "gatew",
+        "ays"
+      ],
+      [
+        "increas",
+        "e"
+      ],
+      [
+        "DR",
+        "S"
+      ],
+      [
+        "Pr",
+        "actices"
+      ],
+      [
+        "Pr",
+        "imary"
+      ],
+      [
+        "Per",
+        "form"
+      ],
+      [
+        "Per",
+        "formance"
+      ],
+      [
+        "SAN",
+        "s"
+      ],
+      [
+        "du",
+        "plicate"
+      ],
+      [
+        "fil",
+        "es"
+      ],
+      [
+        "fil",
+        "ter"
+      ],
+      [
+        "lim",
+        "its"
+      ],
+      [
+        "lim",
+        "ited"
+      ],
+      [
+        "pre",
+        "vents"
+      ],
+      [
+        "pre",
+        "mises"
+      ],
+      [
+        "par",
+        "t"
+      ],
+      [
+        "typ",
+        "es"
+      ],
+      [
+        "typ",
+        "ically"
+      ],
+      [
+        "wide",
+        "ly"
+      ],
+      [
+        "ensu",
+        "re"
+      ],
+      [
+        "ensu",
+        "res"
+      ],
+      [
+        "coll",
+        "ects"
+      ],
+      [
+        "coll",
+        "ection"
+      ],
+      [
+        "success",
+        "ful"
+      ],
+      [
+        "patch",
+        "es"
+      ],
+      [
+        "second",
+        "ary"
+      ],
+      [
+        "standard",
+        "ized"
+      ],
+      [
+        "Encryp",
+        "t"
+      ],
+      [
+        "Encryp",
+        "tion"
+      ],
+      [
+        "bloc",
+        "k"
+      ],
+      [
+        "bloc",
+        "ks"
+      ],
+      [
+        "session",
+        "s"
+      ],
+      [
+        "aggreg",
+        "ation"
+      ],
+      [
+        "aggreg",
+        "ates"
+      ],
+      [
+        "16",
+        "8"
+      ],
+      [
+        "19",
+        "2"
+      ],
+      [
+        "BG",
+        "P"
+      ],
+      [
+        "CI",
+        "DR"
+      ],
+      [
+        "Cent",
+        "ralized"
+      ],
+      [
+        "Cap",
+        "acity"
+      ],
+      [
+        "Clu",
+        "sters"
+      ],
+      [
+        "Do",
+        "cument"
+      ],
+      [
+        "Ded",
+        "uplication"
+      ],
+      [
+        "Dom",
+        "ain"
+      ],
+      [
+        "Dynam",
+        "ic"
+      ],
+      [
+        "Ea",
+        "st"
+      ],
+      [
+        "Fail",
+        "over"
+      ],
+      [
+        "Im",
+        "plement"
+      ],
+      [
+        "Jit",
+        "ter"
+      ],
+      [
+        "Man",
+        "y"
+      ],
+      [
+        "Nor",
+        "th"
+      ],
+      [
+        "OS",
+        "PF"
+      ],
+      [
+        "Or",
+        "ganizations"
+      ],
+      [
+        "Rou",
+        "ting"
+      ],
+      [
+        "Sh",
+        "ared"
+      ],
+      [
+        "Sp",
+        "ine"
+      ],
+      [
+        "Su",
+        "bn"
+      ],
+      [
+        "Ser",
+        "ver"
+      ],
+      [
+        "Sec",
+        "ondary"
+      ],
+      [
+        "Scal",
+        "ability"
+      ],
+      [
+        "Switch",
+        "ing"
+      ],
+      [
+        "Sys",
+        "log"
+      ],
+      [
+        "SSI",
+        "D"
+      ],
+      [
+        "Ter",
+        "ms"
+      ],
+      [
+        "Un",
+        "managed"
+      ],
+      [
+        "aff",
+        "ected"
+      ],
+      [
+        "amo",
+        "unt"
+      ],
+      [
+        "amon",
+        "g"
+      ],
+      [
+        "bet",
+        "ter"
+      ],
+      [
+        "bles",
+        "hoot"
+      ],
+      [
+        "cor",
+        "ruption"
+      ],
+      [
+        "cli",
+        "ents"
+      ],
+      [
+        "dro",
+        "pp"
+      ],
+      [
+        "det",
+        "ermin"
+      ],
+      [
+        "dist",
+        "ances"
+      ],
+      [
+        "dynam",
+        "ically"
+      ],
+      [
+        "fo",
+        "undation"
+      ],
+      [
+        "feat",
+        "ures"
+      ],
+      [
+        "gig",
+        "abytes"
+      ],
+      [
+        "lon",
+        "g"
+      ],
+      [
+        "mu",
+        "ch"
+      ],
+      [
+        "mess",
+        "ages"
+      ],
+      [
+        "nec",
+        "essary"
+      ],
+      [
+        "off",
+        "ers"
+      ],
+      [
+        "oct",
+        "ets"
+      ],
+      [
+        "por",
+        "tions"
+      ],
+      [
+        "pet",
+        "abytes"
+      ],
+      [
+        "rat",
+        "her"
+      ],
+      [
+        "set",
+        "tings"
+      ],
+      [
+        "sof",
+        "tware"
+      ],
+      [
+        "sol",
+        "id"
+      ],
+      [
+        "scop",
+        "e"
+      ],
+      [
+        "sou",
+        "th"
+      ],
+      [
+        "trou",
+        "bleshoot"
+      ],
+      [
+        "trun",
+        "k"
+      ],
+      [
+        "var",
+        "iation"
+      ],
+      [
+        "volu",
+        "me"
+      ],
+      [
+        "wled",
+        "gements"
+      ],
+      [
+        "inst",
+        "alled"
+      ],
+      [
+        "indic",
+        "ates"
+      ],
+      [
+        "rema",
+        "ining"
+      ],
+      [
+        "stat",
+        "us"
+      ],
+      [
+        "stream",
+        "ing"
+      ],
+      [
+        "attach",
+        "ed"
+      ],
+      [
+        "itec",
+        "tures"
+      ],
+      [
+        "proble",
+        "ms"
+      ],
+      [
+        "dedu",
+        "plication"
+      ],
+      [
+        "resul",
+        "ts"
+      ],
+      [
+        "coex",
+        "ist"
+      ],
+      [
+        "radi",
+        "o"
+      ],
+      [
+        "toget",
+        "her"
+      ],
+      [
+        "perio",
+        "dically"
+      ],
+      [
+        "issu",
+        "es"
+      ],
+      [
+        "arch",
+        "itectures"
+      ],
+      [
+        "suffic",
+        "ient"
+      ],
+      [
+        "uniqu",
+        "ely"
+      ],
+      [
+        "comput",
+        "er"
+      ],
+      [
+        "import",
+        "ant"
+      ],
+      [
+        "reduc",
+        "tion"
+      ],
+      [
+        "strength",
+        "ens"
+      ],
+      [
+        "assign",
+        "s"
+      ],
+      [
+        "integ",
+        "ration"
+      ],
+      [
+        "connection",
+        "less"
+      ],
+      [
+        "upgra",
+        "des"
+      ],
+      [
+        "descr",
+        "ibes"
+      ],
+      [
+        "pool",
+        "ing"
+      ],
+      [
+        "ackno",
+        "wledgements"
+      ],
+      [
+        "separ",
+        "ate"
+      ],
+      [
+        "controll",
+        "ers"
+      ],
+      [
+        "Compon",
+        "ents"
+      ],
+      [
+        "disrup",
+        "tive"
+      ],
+      [
+        "interfac",
+        "e"
+      ],
+      [
+        "defaul",
+        "t"
+      ],
+      [
+        "hyperconver",
+        "ged"
+      ],
+      [
+        "Subn",
+        "et"
+      ],
+      [
+        "dropp",
+        "ed"
+      ],
+      [
+        "determin",
+        "e"
+      ]
+    ]
+  }
+}

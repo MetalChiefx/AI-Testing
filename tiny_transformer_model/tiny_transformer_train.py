@@ -4,7 +4,11 @@ from torch.nn import functional as F
 from pathlib import Path
 import json
 import time
-
+from tokenizers import Tokenizer
+from tokenizers.models import BPE
+from tokenizers.trainers import BpeTrainer
+from tokenizers.pre_tokenizers import Whitespace
+from transformers import PreTrainedTokenizerFast
 
 # --------------------------------------------------
 # Configuration
@@ -26,14 +30,11 @@ MAX_ITERS = 5000
 EVAL_INTERVAL = 200
 LEARNING_RATE = 3e-4
 EVAL_ITERS = 100
-
 EMBEDDING_DIM = 256
 NUM_HEADS = 8
 NUM_LAYERS = 6
 DROPOUT = 0.2
-
 GENERATE_TOKENS = 300
-
 
 # --------------------------------------------------
 # Device Setup
@@ -45,7 +46,6 @@ def get_device():
     elif torch.cuda.is_available():
         return torch.device("cuda")
     return torch.device("cpu")
-
 
 device = get_device()
 print(f"Using device: {device}")
@@ -130,7 +130,6 @@ def load_training_directory(directory):
 
     return full_text
 
-
 text = load_training_directory(TRAINING_DIR)
 print(
 f"Training corpus size: "
@@ -142,33 +141,76 @@ if len(text) < 100:
 
 
 # --------------------------------------------------
-# Character-Level Tokenizer
+# Tokenizer
 # --------------------------------------------------
+TOKENIZER_DIR = "tokenizer"
 
-chars = sorted(list(set(text)))
-vocab_size = len(chars)
+def build_tokenizer():
 
-char_to_id = {ch: i for i, ch in enumerate(chars)}
-id_to_char = {i: ch for ch, i in char_to_id.items()}
+    tokenizer_path = Path(TOKENIZER_DIR)
 
+    if (tokenizer_path / "tokenizer.json").exists():
 
-def encode(input_text):
-    return [char_to_id[ch] for ch in input_text]
+        return PreTrainedTokenizerFast.from_pretrained(
+            TOKENIZER_DIR
+        )
 
+    tokenizer = Tokenizer(BPE(unk_token="[UNK]"))
 
-def decode(token_ids):
-    return "".join([id_to_char[i] for i in token_ids])
+    tokenizer.pre_tokenizer = Whitespace()
 
+    trainer = BpeTrainer(
+        vocab_size=8000,
+        special_tokens=[
+            "[PAD]",
+            "[UNK]",
+            "[BOS]",
+            "[EOS]"
+        ]
+    )
+
+    tokenizer.train_from_iterator(
+        [text],
+        trainer=trainer
+    )
+
+    Path(TOKENIZER_DIR).mkdir(
+    parents=True,
+    exist_ok=True
+    )
+    tokenizer.save(f"{TOKENIZER_DIR}/tokenizer.json")
+
+    hf_tokenizer = PreTrainedTokenizerFast(
+        tokenizer_file=f"{TOKENIZER_DIR}/tokenizer.json",
+        unk_token="[UNK]",
+        pad_token="[PAD]",
+        bos_token="[BOS]",
+        eos_token="[EOS]"
+    )
+
+    hf_tokenizer.save_pretrained(TOKENIZER_DIR)
+
+    return hf_tokenizer
+    
+tokenizer = build_tokenizer()
+
+vocab_size = tokenizer.vocab_size
+
+print("Tokenizer vocabulary:", vocab_size)
 
 print(f"Text length: {len(text)} characters")
 print(f"Vocabulary size: {vocab_size}")
-
 
 # --------------------------------------------------
 # Prepare Dataset
 # --------------------------------------------------
 
-data = torch.tensor(encode(text), dtype=torch.long)
+encoded_text = tokenizer.encode(text)
+
+data = torch.tensor(
+    encoded_text,
+    dtype=torch.long
+)
 
 split_index = int(0.9 * len(data))
 train_data = data[:split_index]
@@ -193,7 +235,6 @@ def get_batch(split):
     y = y.to(device)
 
     return x, y
-
 
 # --------------------------------------------------
 # Transformer Components
@@ -239,7 +280,6 @@ class AttentionHead(nn.Module):
 
         return output
 
-
 class MultiHeadAttention(nn.Module):
     """
     Multiple self-attention heads in parallel.
@@ -280,7 +320,6 @@ class FeedForward(nn.Module):
     def forward(self, x):
         return self.network(x)
 
-
 class TransformerBlock(nn.Module):
     """
     Transformer block:
@@ -305,7 +344,6 @@ class TransformerBlock(nn.Module):
         x = x + self.self_attention(self.layer_norm_1(x))
         x = x + self.feed_forward(self.layer_norm_2(x))
         return x
-
 
 # --------------------------------------------------
 # GPT-Style Language Model
@@ -358,15 +396,35 @@ class TinyTransformerLanguageModel(nn.Module):
             logits, loss = self(index_context)
 
             logits = logits[:, -1, :]
+            temperature = 0.8
+            logits = logits / temperature
+            top_k = 30
+            values, indices = torch.topk(
+                logits,
+                top_k
+            )
+            
+            filtered_logits = torch.full_like(
+                logits,
+                float("-inf")
+            )
+            
+            filtered_logits.scatter_(
+                1,
+                indices,
+                values
+            )
 
-            probabilities = F.softmax(logits, dim=-1)
+            probabilities = F.softmax(
+                logits,
+                dim=-1
+            )
 
             next_index = torch.multinomial(probabilities, num_samples=1)
 
             index = torch.cat((index, next_index), dim=1)
 
         return index
-
 
 # --------------------------------------------------
 # Loss Evaluation
@@ -392,11 +450,10 @@ def estimate_loss(model):
 
     return output
 
-
 # --------------------------------------------------
 # Save Model and Vocabulary
 # --------------------------------------------------
-def save_artifacts(model):
+def save_artifacts(model, tokenizer):
 
     Path(MODEL_DIR).mkdir(exist_ok=True)
 
@@ -406,9 +463,10 @@ def save_artifacts(model):
     # -----------------------------
     # Vocabulary
     # -----------------------------
-    with open(VOCAB_FILE, "w", encoding="utf-8") as f:
-        json.dump(char_to_id, f, indent=2, ensure_ascii=False)
+    vocab = tokenizer.get_vocab()
 
+    with open(VOCAB_FILE, "w", encoding="utf-8") as f:
+        json.dump(vocab, f, indent=2, ensure_ascii=False)
     # -----------------------------
     # tokenizer.json
     # -----------------------------
@@ -421,9 +479,9 @@ def save_artifacts(model):
         "pre_tokenizer": None,
         "post_processor": None,
         "decoder": None,
-        "model": {
+       "model": {
             "type": "WordLevel",
-            "vocab": char_to_id,
+            "vocab": vocab,
             "unk_token": "[UNK]"
         }
     }
@@ -477,8 +535,6 @@ def save_artifacts(model):
 
     print(f"\nSaved model package to {MODEL_DIR}/")
 
-
-
 # --------------------------------------------------
 # Main Training Loop
 # --------------------------------------------------
@@ -520,11 +576,14 @@ def main():
 
     start_token = torch.zeros((1, 1), dtype=torch.long, device=device)
     generated_ids = model.generate(start_token, max_new_tokens=GENERATE_TOKENS)
-    generated_text = decode(generated_ids[0].tolist())
+    generated_text = tokenizer.decode(
+        generated_ids[0].tolist(),
+        skip_special_tokens=True
+    )
 
     print(generated_text)
 
-    save_artifacts(model)
+    save_artifacts(model, tokenizer)
 
 
 if __name__ == "__main__":
