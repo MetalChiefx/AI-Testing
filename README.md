@@ -21,6 +21,34 @@ This implementation is intended as an educational and experimental framework for
 
 ---
 
+## Getting Started
+
+> **Run training before using the chat.** The trained weights file (`tiny_transformer_model/model/pytorch_model.bin`) is excluded by `.gitignore` and is not in the repository. A fresh clone has no trained model, so `chat.py` will fail with `Could not find trained model file` until you train one.
+
+1. Install the dependencies:
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+2. Train the model. This reads every `.txt` file in `tiny_transformer_model/training_data/` and saves the model to `tiny_transformer_model/model/`:
+
+   ```bash
+   python tiny_transformer_model/tiny_transformer_train.py
+   ```
+
+3. Start the chat:
+
+   ```bash
+   python chat.py
+   ```
+
+Both scripts find their files relative to their own location, so you can run them from any directory.
+
+Retrain whenever you add or change training data. The vocabulary is built from the characters in the training files, so a model trained on old data won't match the new `vocab.json` and `config.json`.
+
+---
+
 ## How It Works
 
 ### Training Process
@@ -334,14 +362,14 @@ Key training parameters:
 
 ```python
 BATCH_SIZE = 32
-BLOCK_SIZE = 128
+BLOCK_SIZE = 256
 
 EMBEDDING_DIM = 256
 
 NUM_HEADS = 8
 NUM_LAYERS = 6
 
-MAX_ITERS = 5000
+MAX_ITERS = 1000
 
 LEARNING_RATE = 3e-4
 ```
@@ -349,10 +377,10 @@ LEARNING_RATE = 3e-4
 ### Context Window
 
 ```python
-BLOCK_SIZE = 128
+BLOCK_SIZE = 256
 ```
 
-The model can view up to 128 characters of context when making predictions.
+The model can view up to 256 characters of context when making predictions.
 
 ---
 
@@ -477,8 +505,8 @@ Stores hyperparameters such as:
 
 ```json
 {
-  "vocab_size": 80,
-  "block_size": 128,
+  "vocab_size": 66,
+  "block_size": 256,
   "embedding_dim": 256,
   "num_heads": 8,
   "num_layers": 6
