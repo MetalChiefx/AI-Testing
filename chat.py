@@ -9,7 +9,9 @@ import json
 # Model Folder Configuration
 # --------------------------------------------------
 
-MODEL_DIR = "./tiny_transformer_model/model"
+# Resolve paths relative to this script so it works from any directory.
+SCRIPT_DIR = Path(__file__).resolve().parent
+MODEL_DIR = SCRIPT_DIR / "tiny_transformer_model" / "model"
 
 MODEL_FILE = f"{MODEL_DIR}/pytorch_model.bin"
 VOCAB_FILE = f"{MODEL_DIR}/vocab.json"

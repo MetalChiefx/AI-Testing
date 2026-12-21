@@ -10,8 +10,11 @@ import time
 # Configuration
 # --------------------------------------------------
 
-TRAINING_DIR = "./tiny_transformer_model/training_data"
-MODEL_DIR = "model"
+# Resolve paths relative to this script so it works from any directory.
+SCRIPT_DIR = Path(__file__).resolve().parent
+
+TRAINING_DIR = SCRIPT_DIR / "training_data"
+MODEL_DIR = SCRIPT_DIR / "model"
 
 MODEL_FILE = f"{MODEL_DIR}/pytorch_model.bin"
 VOCAB_FILE = f"{MODEL_DIR}/vocab.json"
